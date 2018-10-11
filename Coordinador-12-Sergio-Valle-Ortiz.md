@@ -4,4 +4,4 @@ Hola a todos soy Sergio , trabajaremos muy bien juntos.
 
 * Gabriel Graciano Herrera
 
-Equipo dinamita 🔥.
+Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆.
