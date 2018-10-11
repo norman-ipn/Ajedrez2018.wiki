@@ -14,8 +14,8 @@ ii. Rendirse: **rendirse**
 
 iii. Reiniciar: **reiniciar**
 
-iv. Movimientos limite: limiteDeMovimientos
+iv. Movimientos limite: **limiteDeMovimientos**
 
-v. Tablas por ahogado: tablasPorAhogado
+v. Tablas por ahogado: **tablasPorAhogado**
 
-vi. Insuficiencia de material: piezasInsuficientes
+vi. Insuficiencia de material: **piezasInsuficientes**
