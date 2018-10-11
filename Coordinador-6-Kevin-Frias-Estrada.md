@@ -11,6 +11,7 @@ Adelante :)
 Funciones: 
 
 -recibirCoord
+
 -imprimirTabl
 
 
