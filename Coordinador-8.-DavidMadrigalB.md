@@ -5,3 +5,4 @@ Integrantes:
 * Leal Hernandez Cesar
 * Gomez Garibay Hiram Alejandro
 * Enriquez Rivera Alejandro
+* Hernández Hernández Rubén
