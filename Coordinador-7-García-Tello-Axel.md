@@ -5,3 +5,5 @@ Las personas que gusten estar en este grupo de trabajo, favor de colocar sus nom
 *Esquivel Ventura Yaron David
 
 *Jimenez Fernandez Pidal Alan
+
+*García García Cesar
