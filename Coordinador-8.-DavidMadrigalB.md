@@ -13,3 +13,7 @@ Integrantes:
 * Enriquez Rivera Alejandro
 * Hernández Hernández Rubén
 
+MODULOS A DESARROLAR: 
+* PEÓN
+* TORRE
+* CABALLO
