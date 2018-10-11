@@ -1,6 +1,8 @@
 Se busca compromiso, trabajo y diversión.
 **"La técnica al Servicio de la Patria"**
 
+![](https://media.tenor.com/images/6eb53c031615313935b1ffa6716c883a/tenor.gif)
+
 TEAM DINAMITA
 
 Integrantes:
