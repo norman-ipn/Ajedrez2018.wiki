@@ -3,4 +3,4 @@ Se busca compromiso, trabajo y diversión.
 Integrantes:
 * Luis Ignacio Sánchez López
 * Leal Hernandez Cesar
-* Hernández Hernández Rubén
+* Gomez Garibay Hiram Alejandro
