@@ -6,3 +6,12 @@ Adelante :)
 
 
 -El equipo trabajará el tablero
+
+
+Funciones: 
+-recibirCoord
+-imprimirTabl
+Nombre de las piezas:
+-PN
+-PB
+-QB
