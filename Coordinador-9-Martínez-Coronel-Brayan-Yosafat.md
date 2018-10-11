@@ -1,4 +1,4 @@
 # ¡Bienvenidos!
 
-Integrantes:
+## Integrantes:
 - Medina Villalpando Josue de Jesus
