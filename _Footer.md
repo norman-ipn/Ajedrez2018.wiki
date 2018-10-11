@@ -1,1 +1,0 @@
-Zepeta Rivera José Antonio
