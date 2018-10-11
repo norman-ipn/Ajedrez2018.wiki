@@ -9,6 +9,7 @@ Adelante :)
 
 
 Funciones: 
+
 -recibirCoord
 -imprimirTabl
 
