@@ -1,1 +1,0 @@
-* Hernández Hernández Rubén
