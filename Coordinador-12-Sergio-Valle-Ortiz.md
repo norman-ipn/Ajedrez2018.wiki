@@ -8,11 +8,11 @@ Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆.
     
 3. Condiciones para ganar/empatar/perder
 
-i. Jaque Mate: validarJaqueMate
+i. Jaque Mate: **validarJaqueMate**
 
-ii. Rendirse: rendirse
+ii. Rendirse: **rendirse**
 
-iii. Reiniciar: reiniciar
+iii. Reiniciar: **reiniciar**
 
 iv. Movimientos limite: limiteDeMovimientos
 
