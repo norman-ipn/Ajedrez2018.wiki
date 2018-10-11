@@ -8,4 +8,12 @@ Las personas que gusten estar en este grupo de trabajo, favor de colocar sus nom
 
 *García García Cesar
 
-Rey, Reina, Alfil
+Piezas a programar: Rey, Reina, Alfil
+
+Nombramiento de las funciones:
+    Alfil
+moverAlfil
+comerAlfil
+hacerJaqueAlfil
+    Rey
+moverRey
