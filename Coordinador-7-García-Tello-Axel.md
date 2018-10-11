@@ -7,3 +7,5 @@ Las personas que gusten estar en este grupo de trabajo, favor de colocar sus nom
 *Jimenez Fernandez Pidal Alan
 
 *García García Cesar
+
+Caballo, Rey, Reina
