@@ -8,4 +8,4 @@ Las personas que gusten estar en este grupo de trabajo, favor de colocar sus nom
 
 *García García Cesar
 
-Caballo, Rey, Reina
+Rey, Reina, Alfil
