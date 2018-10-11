@@ -1,4 +1,4 @@
 # ¡Bienvenidos!
 Los espero :)
 Integrantes:
--Medina Villalpando Josue de Jesus
+- Medina Villalpando Josue de Jesus
