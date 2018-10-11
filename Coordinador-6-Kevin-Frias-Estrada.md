@@ -11,6 +11,9 @@ Adelante :)
 Funciones: 
 -recibirCoord
 -imprimirTabl
+
+
+
 Nombre de las piezas:
 -PN
 -PB
