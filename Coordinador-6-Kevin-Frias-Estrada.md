@@ -5,4 +5,4 @@ Adelante :)
 * Montes Guerrero Daniel
 
 
--Mi equipo trabajará el tablero
+-El equipo trabajará el tablero
