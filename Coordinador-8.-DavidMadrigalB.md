@@ -1,5 +1,8 @@
 Se busca compromiso, trabajo y diversión.
 **"La técnica al Servicio de la Patria"**
+
+TEAM DINAMITA
+
 Integrantes:
 * Luis Ignacio Sánchez López
 * Leal Hernandez Cesar
