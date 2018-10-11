@@ -4,5 +4,6 @@ Integrantes:
 * Luis Ignacio Sánchez López
 * Leal Hernandez Cesar
 * Gomez Garibay Hiram Alejandro
+* De La Cruz Sierra Diana Paola
 * Enriquez Rivera Alejandro
 * Hernández Hernández Rubén
