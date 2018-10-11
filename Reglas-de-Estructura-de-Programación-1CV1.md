@@ -1,4 +1,4 @@
-#Estilo
+# Estilo
 - EL estilo a usar es CamelCase
 - La primera letra de todas las funciones y variables son minúsculas
 - Los acentos serán ignorados
@@ -6,9 +6,9 @@
 
 Por ejemplo: **moverPeon**
 
-#Funciones
+# Funciones
 La función se va a escribir de acuerdo a los siguiente: "verbo en infinitivo + Objeto a manipular".
 Por ejemplo: "moverPeon"
 
-#Variables
+# Variables
 Las variables *deben de ser bastante descriptivas*, por ejemplo: **columnaPeon**
