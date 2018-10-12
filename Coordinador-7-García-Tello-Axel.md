@@ -28,3 +28,10 @@ comerRey
 
 detectarJaqueRey
 
+    Reina
+
+moverReina
+
+comerReina
+
+hacerJaqueReina
