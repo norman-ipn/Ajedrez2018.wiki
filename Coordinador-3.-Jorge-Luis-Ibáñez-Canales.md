@@ -1,3 +1,1 @@
 Apúntense.
-
-  •Rivera Pérez Ricardo
