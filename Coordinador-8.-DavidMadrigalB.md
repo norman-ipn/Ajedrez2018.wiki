@@ -3,8 +3,6 @@ Se busca compromiso, trabajo y diversión.
 
 ![](https://media.tenor.com/images/6eb53c031615313935b1ffa6716c883a/tenor.gif)
 
-TEAM DINAMITA
-
 Integrantes:
 * Luis Ignacio Sánchez López
 * Leal Hernandez Cesar
@@ -21,6 +19,7 @@ MODULOS A DESARROLAR:
 
 Funciones Peón:
 * moverPeon();
+* moverInicialmentePeon();
 * comerPeon();
 * verficarMovimientoPeon();
 * coronar();
