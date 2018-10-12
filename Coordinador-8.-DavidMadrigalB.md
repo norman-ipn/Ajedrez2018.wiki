@@ -38,4 +38,4 @@ Funciones Caballo:
 * verficarMovimientoCaballo();
 * hacerJaqueCaballo();
 
-*payDeLimon();
+* payDeLimon();
