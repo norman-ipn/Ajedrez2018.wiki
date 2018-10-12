@@ -18,3 +18,22 @@ MODULOS A DESARROLAR:
 * TORRE
 * CABALLO
 * RESTRICCIONES
+
+Funciones Peón:
+* moverPeon();
+* comerPeon();
+* verficarMovimientoPeon();
+* coronar();
+* hacerJaquePeon();
+
+Funciones Torre:
+* moverTorre();
+* comerTorre();
+* verficarMovimientoTorre();
+* hacerJaqueTorre();
+
+Funciones Caballo:
+* moverCaballo();
+* comerCaballo();
+* verficarMovimientoCaballo();
+* hacerJaqueCaballo();
