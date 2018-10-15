@@ -8,9 +8,9 @@ Las personas que gusten estar en este grupo de trabajo, favor de colocar sus nom
 
 *García García Cesar
 
-Piezas a programar: Rey, Reina, Alfil
+**Piezas a programar: Rey, Reina, Alfil**
 
-Nombramiento de las funciones:
+## Nombramiento de las funciones:
 
     Alfil
 
