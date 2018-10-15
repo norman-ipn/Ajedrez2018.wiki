@@ -38,17 +38,17 @@ Funciones Caballo:
 
 # Especificación de Funciones (Todavía está en discusión en el equipo).
 (sin definir) **moverPeon**(  
-posicionInicialFila (Apuntador),  
-posicionInicialColumna (Apuntador),  
-posicionDestinoFila (int),  
-posicionDestinoColumna (sin definir),  
+FilaInicialPeon(Apuntador),  
+ColumnaInicialPeon(Apuntador),  
+FilaDestinoPeon(int),  
+ColumnaDestionPeon(sin definir),  
 numeroDePeon (sin definir)  
 );
 
 (sin definir) **comerPeon**(  
-posicionInicialFila (Apuntador),  
-posicionInicialColumna (Apuntador),  
-posicionPiezaAComerFila (int),  
-posicionPiezaAComerColumna (sin definir),  
+FilaInicialPeon(Apuntador),  
+ColumnaInicialPeon(Apuntador), 
+FilaPiezaAComer (int),  
+ColumnaPiezaAComer(sin definir),  
 numeroDePeon (sin definir)  
 );
