@@ -1,7 +1,5 @@
 Se busca compromiso, trabajo y diversión.
-**"La técnica al Servicio de la Patria"**
-
-![](https://media.tenor.com/images/6eb53c031615313935b1ffa6716c883a/tenor.gif)
+## **"La técnica al Servicio de la Patria"**
 
 Integrantes:
 * Luis Ignacio Sánchez López
@@ -11,12 +9,13 @@ Integrantes:
 * Enriquez Rivera Alejandro
 * Hernández Hernández Rubén
 
-MODULOS A DESARROLAR: 
+MÓDULOS A DESARROLAR: 
 * PEÓN
 * TORRE
 * CABALLO
 * RESTRICCIONES
 
+# Nombramiento de Funciones
 Funciones Peón:
 * moverPeon();
 * moverInicialmentePeon();
@@ -36,3 +35,20 @@ Funciones Caballo:
 * comerCaballo();
 * verficarMovimientoCaballo();
 * hacerJaqueCaballo();
+
+# Especificación de Funciones (Todavía está en discusión en el equipo).
+(sin definir) moverPeon(
+posicionInicialFila (Apuntador),
+posicionInicialColumna (Apuntador),
+posicionDestinoFila (int),
+posicionDestinoColumna (sin definir),
+numeroDePeon (sin definir)
+);
+
+(sin definir) comerPeon(
+posicionInicialFila (Apuntador),
+posicionInicialColumna (Apuntador),
+posicionPiezaAComerFila (int),
+posicionPiezaAComerColumna (sin definir),
+numeroDePeon (sin definir)
+);
