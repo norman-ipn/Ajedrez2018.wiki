@@ -5,3 +5,5 @@ Integrantes:
 -Tzintzun Gonzalez David
 
 -Luis Jesús Nava Clemente 
+
+-Cruz Ramírez Manuel Esaú
