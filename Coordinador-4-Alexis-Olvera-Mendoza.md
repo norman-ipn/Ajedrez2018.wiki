@@ -5,6 +5,7 @@ Módulos:
 ***
 
 Integrantes:
-* Soy Dilan 
+* Dilan 
 * Omar
 * Sebastián
+* Ignacio
