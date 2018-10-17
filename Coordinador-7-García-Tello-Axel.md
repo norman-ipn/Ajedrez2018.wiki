@@ -38,7 +38,7 @@ hacerJaqueReina
 
 ## Pseudocodigo
 
-###moverAlfil
+### moverAlfil
 
 nada “moverAlfil” ( texto “color” [b,N], apuntador entero “ubicación horizontal” [1-8], apuntador entero “ubicación vertical” [1-8], entero “número de lugares a mover”, entero “dirección” [1: derecho frente, 2: izquierdo frente, 3: derecho atrás, 4: izquierdo atrás]){
 
@@ -111,7 +111,7 @@ retornar 0;
 
 }
 
-##comerAlfil
+## comerAlfil
 
 Nada “comerAlfil” ( texto “color” [b,n], entero “ubicación horizontal” [1-8], entero “ubicación vertical” [1-8], apuntador entero “horizontalpion1” [1-8], apuntador entero “verticalpion1” [1-8] texto “colorpion1” [b,n], ... //Hacer esto con todas las piezas del tablero){
 
