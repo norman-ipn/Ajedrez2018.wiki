@@ -1,2 +1,2 @@
-.
-Ayala Segoviano Donaldo Horacio
+-Ayala Segoviano Donaldo Horacio
+-Galvan Zaldivar Jose Joaquin
