@@ -1,3 +1,8 @@
+# Integrantes
+* Ayala Segoviano Donaldo Horacio
+* Galvan Zaldivar Jose Joaquin
+* Sebastian Cipriano Damian
+
 # Módulos
 ## 10- Determinar el número de piezas que quedan en el juego.
 #### 10.1- Conteo de cada tipo de piezas blancas.
@@ -11,7 +16,3 @@
 #### 11.5- Imprimir el tablero.
 #### 11.6- Guardar la posición de una pieza.
 #### 11.7- Establecer los límites del tablero.
-# Integrantes
-* Ayala Segoviano Donaldo Horacio
-* Galvan Zaldivar Jose Joaquin
-* Sebastian Cipriano Damian
