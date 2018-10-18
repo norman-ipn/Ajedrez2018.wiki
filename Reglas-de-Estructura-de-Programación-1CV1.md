@@ -17,9 +17,12 @@ Para las variables con los datos de ubicación de las piezas su estructura seria
 2. Color
 3. No. de pieza
 4. Ubicación
+
 Ejemplo: **PeonNegro1Horizontal**
+
 En el caso de las variable con el color de las piezas su estructura seria: 
 1. Pieza
 2. No. de pieza
 3. "Color"
+
 Ejemplo: **Pion1Color**
