@@ -4,11 +4,10 @@ Adelante :)
 
 * Montes Guerrero Daniel
 
+##Módulo a trabajar: 
+**El tablero**
 
--El equipo trabajará el tablero
-
-
-Funciones: 
+##Nombramiento de funciones: 
 
 -recibirCoord
 
