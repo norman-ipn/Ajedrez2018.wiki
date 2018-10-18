@@ -7,5 +7,4 @@ Módulos:
 Integrantes:
 * Dilan 
 * Omar
-* Sebastián
 * Ignacio
