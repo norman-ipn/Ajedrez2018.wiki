@@ -11,12 +11,14 @@ Adelante :)
 
 ### Recibir la posicion de la pieza que quieres mover 
 
-recibirCoordenadas(){
+recibirCoordenadas(   ){
+
 }
 
 ### Imprimir tablero con la posición actual de las piezas 
 
-imprimirTablero(){
+imprimirTablero(   ){
+
 {
 
 ## Nombrameinto de Piezas: 
