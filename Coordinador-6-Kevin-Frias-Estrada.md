@@ -9,8 +9,12 @@ Adelante :)
 
 ## Nombramiento de funciones: 
 
+### Recibir la posicion de la pieza que quieres mover 
+
 recibirCoordenadas(){
 }
+
+### Imprimir tablero con la posición actual de las piezas 
 
 imprimirTablero(){
 {
