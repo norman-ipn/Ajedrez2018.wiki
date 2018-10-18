@@ -10,12 +10,12 @@ Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆.
 
 i. Jaque Mate: **validarJaqueMate**
 
-ii. Rendirse: **rendirse**
+ii. Rendirse: **cederElJuego**
 
 iii. Reiniciar: **reiniciar**
 
-iv. Movimientos limite: **limiteDeMovimientos**
+iv. Movimientos limite: **validarLimiteDeMovimientos**
 
-v. Tablas por ahogado: **tablasPorAhogado**
+v. Tablas por ahogado: **validarTablasPorAhogado**
 
-vi. Insuficiencia de material: **piezasInsuficientes**
+vi. Insuficiencia de material: **validarPiezasSuficientes**
