@@ -9,11 +9,16 @@ Adelante :)
 
 ## Nombramiento de funciones: 
 
--recibirCoordenadas
+recibirCoordenadas(){
+}
 
--imprimirTablero
+imprimirTablero(){
+{
 
 ## Nombrameinto de Piezas: 
+
 -PN
+
 -PB
+
 -QB
