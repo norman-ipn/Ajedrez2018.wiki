@@ -47,7 +47,7 @@ numeroDePeon (sin definir)
 
 (sin definir) **comerPeon**(  
 filaInicialPeon (Apuntador),  
-columnaInicialPeon (Apuntador), 
+columnaInicialPeon (Apuntador),  
 filaPiezaAComer (int),  
 columnaPiezaAComer (sin definir),  
 numeroDePeon (sin definir)  
