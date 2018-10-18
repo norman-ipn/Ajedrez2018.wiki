@@ -9,13 +9,11 @@ Adelante :)
 
 ## Nombramiento de funciones: 
 
--recibirCoord
+-recibirCoordenadas
 
--imprimirTabl
+-imprimirTablero
 
-
-
-Nombre de las piezas:
+## Nombrameinto de Piezas: 
 -PN
 -PB
 -QB
