@@ -28,3 +28,5 @@ imprimirTablero(   ){
 -PB
 
 -QB
+
+(Aun en discusión) 
