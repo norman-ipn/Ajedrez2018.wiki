@@ -4,3 +4,4 @@ Anotense quien quiera trabajar conmigo.
 * Raya Chávez Samuel Antonio
 * Rivera Pérez Ricardo
 * Montoya Uribe Miguel Angel 
+* Martínez Méndez Eduardo Isai
