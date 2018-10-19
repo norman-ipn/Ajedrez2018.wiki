@@ -8,3 +8,4 @@ Integrantes:
 * Dilan 
 * Omar
 * Ignacio
+* Daniel
