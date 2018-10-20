@@ -1,7 +1,7 @@
 Se busca compromiso, trabajo y diversión.
 ## **"La técnica al Servicio de la Patria"**
 
-Integrantes:
+## Integrantes:
 * Luis Ignacio Sánchez López
 * Leal Hernandez Cesar
 * Gomez Garibay Hiram Alejandro
@@ -9,11 +9,11 @@ Integrantes:
 * Enriquez Rivera Alejandro
 * Hernández Hernández Rubén
 
-MÓDULOS A DESARROLAR: 
+# Módulos a trabajar:  
+### 2. Piezas: 
 * PEÓN
 * TORRE
 * CABALLO
-* RESTRICCIONES
 
 # Nombramiento de Funciones
 Funciones Peón:
@@ -36,7 +36,7 @@ Funciones Caballo:
 * verficarMovimientoCaballo();
 * hacerJaqueCaballo();
 
-# Especificación de Funciones (Todavía está en discusión en el equipo).
+# Funciones Definidas (Todavía está en discusión en el equipo).
 int **moverPeon**(  
 int* filaInicialPeon,  
 int* columnaInicialPeon,  
@@ -52,22 +52,22 @@ int columnapiezaAmer,
 colorPeon (sin definir)  
 ){} 
 
-int **moverInicialmentePeon**(
+int **moverInicialmentePeon**(  
 int* filaInicialPeon,  
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
 int columnaDestinoPeon  
 ){}
 
-(sin definir) **coronar**(
+(sin definir) **coronar**(  
 
 ){}
 
-(sin definir) **hacerJaquePeon**(
+(sin definir) **hacerJaquePeon**(  
 
 ){}
 
-int **moverTorre**(
+int **moverTorre**(  
 int* filaInicialTorre,  
 int* columnaInicialTorre,  
 int filaDestinoTorre,  
@@ -82,17 +82,17 @@ int **comerTorre**(
 
 ){}
 
-int **moverCaballo**(
+int **moverCaballo**(  
 int* filaInicialCaballo,  
 int* columnaInicialCaballo,  
 int filaDestinoCaballo,  
 int columnaDestinoCaballo 
 ){}
 
-int **comerCaballo**(
+int **comerCaballo**(  
 
 ){}
 
-(sin definir) **hacerJaqueCaballo**(
+(sin definir) **hacerJaqueCaballo**(  
 
 ){}
