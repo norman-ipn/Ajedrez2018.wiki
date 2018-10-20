@@ -18,8 +18,8 @@ MÓDULOS A DESARROLAR:
 # Nombramiento de Funciones
 Funciones Peón:
 * moverPeon();
-* moverInicialmentePeon();
 * comerPeon();
+* moverInicialmentePeon();
 * verficarMovimientoPeon();
 * coronar();
 * hacerJaquePeon();
@@ -37,17 +37,62 @@ Funciones Caballo:
 * hacerJaqueCaballo();
 
 # Especificación de Funciones (Todavía está en discusión en el equipo).
-`int **moverPeon**(  `
-`int* filaInicialPeon,  `
-`int* columnaInicialPeon,  `
-`int filaDestinoPeon,  `
-`int columnaDestinoPeon   `
-`);`
+int **moverPeon**(  
+int* filaInicialPeon,  
+int* columnaInicialPeon,  
+int filaDestinoPeon,  
+int columnaDestinoPeon  
+){} 
 
-`int **comerPeon**(  `
-`int* filaInicialPeon,  `
-`int* columnaInicialPeon,  `
-`int filaPiezaAComer,  `
-`int columnaPiezaAComer,  `
-`colorPeon (sin definir)  `
-`);`
+int **comerPeon**(  
+int* filaInicialPeon,  
+int* columnaInicialPeon,  
+int filaPiezaAComer,  
+int columnapiezaAmer,  
+colorPeon (sin definir)  
+){} 
+
+int **moverInicialmentePeon**(
+int* filaInicialPeon,  
+int* columnaInicialPeon,  
+int filaDestinoPeon,  
+int columnaDestinoPeon  
+){}
+
+(sin definir) coronar(
+
+){}
+
+(sin definir) hacerJaquePeon(
+
+){}
+
+int moverTorre(
+int* filaInicialTorre,  
+int* columnaInicialTorre,  
+int filaDestinoTorre,  
+int columnaDestinoTorre 
+){}
+
+int comerTorre(
+
+){}
+
+(sin definir) hacerJaqueTorre(
+
+){}
+
+int moverCaballo(
+int* filaInicialCaballo,  
+int* columnaInicialCaballo,  
+int filaDestinoCaballo,  
+int columnaDestinoCaballo 
+){}
+
+int comerCaballo(
+
+){}
+
+(sin definir) hacerJaqueCaballo(
+
+){}
