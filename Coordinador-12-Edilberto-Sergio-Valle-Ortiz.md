@@ -12,9 +12,9 @@ Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆
 
 | Nombre  | Nombre de la función |
 | ------------- | ------------- |
-| i. Jaque Mate  | validarJaqueMate  |
-| ii. Rendirse  | cederElJuego  |
-| iii. Reiniciar  | reiniciar  |
-| iv. Movimientos limite  | validarLimiteDeMovimientos  |
-| v. Tablas por ahogado | validarTablasPorAhogado  |
-| vi. Insuficiencia de material  | validarPiezasSuficientes |
+| `Jaque Mate`  | validarJaqueMate  |
+| `Rendirse`  | cederElJuego  |
+| `Reiniciar`  | reiniciar  |
+| `Movimientos limite`  | validarLimiteDeMovimientos  |
+| `Tablas por ahogado` | validarTablasPorAhogado  |
+| `Insuficiencia de material`  | validarPiezasSuficientes |
