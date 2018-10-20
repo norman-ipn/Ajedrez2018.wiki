@@ -37,18 +37,17 @@ Funciones Caballo:
 * hacerJaqueCaballo();
 
 # Especificación de Funciones (Todavía está en discusión en el equipo).
-(sin definir) **moverPeon**(  
-filaInicialPeon (Apuntador),  
-columnaInicialPeon (Apuntador),  
-filaDestinoPeon (int),  
-columnaDestionPeon (sin definir),  
-numeroDePeon (sin definir)  
-);
+`int **moverPeon**(  `
+`int* filaInicialPeon,  `
+`int* columnaInicialPeon,  `
+`int filaDestinoPeon,  `
+`int columnaDestinoPeon   `
+`);`
 
-(sin definir) **comerPeon**(  
-filaInicialPeon (Apuntador),  
-columnaInicialPeon (Apuntador),  
-filaPiezaAComer (int),  
-columnaPiezaAComer (sin definir),  
-numeroDePeon (sin definir)  
-);
+`int **comerPeon**(  `
+`int* filaInicialPeon,  `
+`int* columnaInicialPeon,  `
+`int filaPiezaAComer,  `
+`int columnaPiezaAComer,  `
+`colorPeon (sin definir)  `
+`);`
