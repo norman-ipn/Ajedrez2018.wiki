@@ -6,7 +6,7 @@
 ***
 # Módulo asignado
 
-**Restricción de Movimientos**
+**Restricciones**
 1. Otra pieza tuya en el mismo lugar
 1. Peones en frente de otra pieza
 1. Verificar movimiento válido de cada pieza
