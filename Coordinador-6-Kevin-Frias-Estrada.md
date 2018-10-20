@@ -23,25 +23,25 @@ imprimirTablero(   ){
 
 (MUY posible adiccion de nuevas funciones )
 
-## Nombrameinto e Inicialización de Piezas: 
+## Nombramiento e Inicialización de Piezas: 
 
-- int TorreBlanco1 = 0;
-- int CaballoBlanco1 = 0;
-- int AlfilBlanco1 = 0;
-- int ReinaBlanco = 0;
-- int ReyBlanco = 0;
-- int TorreBlanco2 = 0;
-- int CaballoBlanco2 = 0;
-- int AlfilBlanco2 = 0;
+- int torreBlanco1 = 0;
+- int caballoBlanco1 = 0;
+- int alfilBlanco1 = 0;
+- int reinaBlanco = 0;
+- int reyBlanco = 0;
+- int torreBlanco2 = 0;
+- int caballoBlanco2 = 0;
+- int alfilBlanco2 = 0;
 
 
-- int TorreNegro1 = 0;
-- int CaballoNegro1 = 0;
-- int AlfilBlanco1 = 0;
-- int ReinaNegro = 0;
-- int ReyNegro = 0;
-- int TorreNegro2 = 0;
-- int CaballoNegro2 = 0;
-- int AlfilNegro2 = 0;
+- int torreNegro1 = 0;
+- int caballoNegro1 = 0;
+- int alfilBlanco1 = 0;
+- int reinaNegro = 0;
+- int reyNegro = 0;
+- int torreNegro2 = 0;
+- int caballoNegro2 = 0;
+- int alfilNegro2 = 0;
 
  
