@@ -59,40 +59,40 @@ int filaDestinoPeon,
 int columnaDestinoPeon  
 ){}
 
-(sin definir) coronar(
+(sin definir) **coronar**(
 
 ){}
 
-(sin definir) hacerJaquePeon(
+(sin definir) **hacerJaquePeon**(
 
 ){}
 
-int moverTorre(
+int **moverTorre**(
 int* filaInicialTorre,  
 int* columnaInicialTorre,  
 int filaDestinoTorre,  
 int columnaDestinoTorre 
 ){}
 
-int comerTorre(
+int **comerTorre**(
 
 ){}
 
-(sin definir) hacerJaqueTorre(
+(sin definir) **hacerJaqueTorre**(
 
 ){}
 
-int moverCaballo(
+int **moverCaballo**(
 int* filaInicialCaballo,  
 int* columnaInicialCaballo,  
 int filaDestinoCaballo,  
 int columnaDestinoCaballo 
 ){}
 
-int comerCaballo(
+int **comerCaballo**(
 
 ){}
 
-(sin definir) hacerJaqueCaballo(
+(sin definir) **hacerJaqueCaballo**(
 
 ){}
