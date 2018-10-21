@@ -42,7 +42,7 @@ int* filaInicialPeon,
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
 int columnaDestinoPeon,  
-char colorPeon,    
+int colorPeon,    
 int filaReyEnemigo,  
 int columnaReyEnemigo  
 ){} 
@@ -52,7 +52,7 @@ int* filaInicialPeon,
 int* columnaInicialPeon,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-char colorPeon,  
+int colorPeon,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){} 
@@ -71,7 +71,7 @@ int* filaInicialPeon,
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
 int columnaDestinoPeon,  
-char colorPeon     
+int colorPeon     
 ){}
 
 int **coronar**(  
@@ -84,7 +84,7 @@ int columnaReyEnemigo
 int **hacerJaquePeon**( 
 int filaInicialPeon,  
 int columnaInicialPeon,  
-char colorPeon,  
+int colorPeon,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
@@ -94,7 +94,7 @@ int* filaInicialTorre,
 int* columnaInicialTorre,  
 int filaDestinoTorre,  
 int columnaDestinoTorre,  
-char colorTorre,    
+int colorTorre,    
 int filaReyEnemigo,  
 int columnaReyEnemigo   
 ){}
@@ -104,7 +104,7 @@ int* filaInicialTorre,
 int* columnaInicialTorre,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-char colorTorre,  
+int colorTorre,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
@@ -114,13 +114,13 @@ int* filaInicialTorre,
 int* columnaInicialTorre,  
 int filaDestinoTorre,  
 int columnaDestinoTorre,   
-char colorTorre   
+int colorTorre   
 ){}
 
 int **hacerJaqueTorre**(
 int filaInicialTorre,  
 int columnaInicialTorre,  
-char colorTorre,  
+int colorTorre,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
@@ -130,7 +130,7 @@ int* filaInicialCaballo,
 int* columnaInicialCaballo,  
 int filaDestinoCaballo,  
 int columnaDestinoCaballo,   
-char colorCaballo,   
+int colorCaballo,   
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
@@ -140,7 +140,7 @@ int* filaInicialCaballo,
 int* columnaInicialCaballo,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-char colorCaballo,  
+int colorCaballo,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
@@ -150,13 +150,13 @@ int* filaInicialCaballo,
 int* columnaInicialCaballo,  
 int filaDestinoCaballo,  
 int columnaDestinoCaballo,   
-char colorCaballo   
+int colorCaballo   
 ){}
 
 int **hacerJaqueCaballo**(  
 int filaInicialCaballo,  
 int columnaInicialCaballo,  
-char colorCaballo,  
+int colorCaballo,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
