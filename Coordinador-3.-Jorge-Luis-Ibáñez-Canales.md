@@ -5,14 +5,25 @@
 
 # Módulos
 ## 10- Determinar el número de piezas que quedan en el juego.
-#### 10.1- Conteo de cada tipo de piezas blancas.
-#### 10.2- Conteo de cada tipo de piezas negras.
-#### 10.3- Contar las piezas que quedan.
 ## 11- Tablero.
-#### 11.1- Designar el número de casillas.
+
 #### 11.2- Designar la ubicación de cada casilla.
-#### 11.3- Designar un color a cada casilla.
-#### 11.4- Designar la casilla que le corresponde a cada pieza al inicio del juego.
-#### 11.5- Imprimir el tablero.
+#### 11.3- Imprimir el tablero.
+#### 11.4- Designar un color a cada casilla (esta función va incluida al momento de imprimir el tablero).
+#### 11.5- Designar la casilla que le corresponde a cada pieza al inicio del juego. (esta igual está incluida en imprimir el tablero.)
+#### 11.1- Designar el número de casillas. (Como el número de casillas es siempre el mismo, se podría decir que esta función también está incluida al momento de imprimir el tablero)
 #### 11.6- Guardar la posición de una pieza.
 #### 11.7- Establecer los límites del tablero.
+
+# Nombramiento de funciones (10):
+| Nombre                      | Nombre de la función       |  Parámetros  |Tipo de retorno|
+| :-------------------------: | :------------------------: |:---------:   | :-----------: |
+| Número de piezas blancas  | contarBlancas              |              |           |
+| Número de piezas negras   | contarNegras               |              |            |
+
+# Nombramiento de funciones (11):
+| Nombre                      | Nombre de la función       |  Parámetros  |Tipo de retorno|
+| :-------------------------: | :------------------------: |:---------:   | :-----------: |
+| Imprimir el Tablero       | imprimirTablero            |              |           |
+| Guardar posición de pieza` | guardarPosición            | Pieza (aún no se discute con qué tipo de dato se manejarán)          |            |
+
