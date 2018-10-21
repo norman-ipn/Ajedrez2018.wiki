@@ -133,3 +133,110 @@ Nada “comerAlfil” ( texto “color” [b,n], entero “ubicacionHorizontal�
 }
 
 //El código funciona igual en todas las funciones de este tipo
+
+## hacerJaqueAlfil
+
+nada “hacerJaqueAlfil” (entero “ubicacionHorizontal” [1-8], entero “ubicacionVertical” [1-8], entero “ubicacionReyHorizontal” [1-8], entero “ubicacionReyVertical” [1-8]){
+
+entero “verificarMovimiento”
+
+Entero “ubicacionHorizontalCambio” = ”ubicacionHorizontal”
+
+Entero “ubicacionVerticalCambio” = ”ubicacionVertical”
+
+    repetir hasta que “ubicacionHorizontalCambio” == [8] o “ubicacionVerticalCambio” == [8]{
+
+        “verificarMovimiento” = función “Verificar movimiento válido de cada pieza” ()
+
+        si “verificarMovimiento” != [2] && “ubicacionReyHorizontal” == ”ubicacionHorizontalCambio” && “ubicacionReyVertical” == ”ubicacionVerticalCambio” entonces{
+
+            imprimir “El rey está en jaque”
+
+            “ubicacionHorizontalCambio” = 8
+
+            “ubicacionVerticalCambio” = 8
+
+        }
+
+        “ubicacionHorizontalCambio”++
+
+        “ubicacionVerticalCambio”++
+
+    }
+
+     “ubicacionHorizontalCambio” = ”ubicacionHorizontal”
+
+     “ubicacionVerticalCambio” = ”ubicacionVertical”
+
+    repetir hasta que “ubicacionHorizontalCambio” == [1] o “ubicacionVerticalCambio” == [8] {
+
+        “verificarMovimiento” = función “Verificar movimiento válido de cada pieza” ()
+
+        si “verificarMovimiento” != [2] && “ubicacionReyHorizontal” == ”ubicacionHorizontalCambio” && “ubicacionReyVertical” == ”ubicacionVerticalCambio” entonces{
+
+            imprimir “El rey está en jaque”
+
+            “ubicaciónHorizontalCambio”= 8
+
+            “ubicaciónVerticalCambio”= 8
+
+        }
+
+        “ubicacionHorizontalCambio”--
+
+        “ubicacionVerticalCambio”++
+
+    }
+
+     “ubicacionHorizontalCambio” = ”ubicacionHorizontal”
+
+     “ubicacionVerticalCambio” = ”ubicacionVertical”
+
+    repetir hasta que “ubicacionHorizontalCambio” == [8] o “ubicacionVerticalCambio” == [1] {
+
+        “verificarMovimiento” = función “Verificar movimiento válido de cada pieza” ()
+
+        si “verificarMovimiento” != [2] && “ubicacionReyHorizontal” == ”ubicacionHorizontalCambio” && “ubicacionReyVertical” == ”ubicacionVerticalCambio” entonces{
+
+            imprimir “El rey está en jaque”
+
+            “ubicacionHorizontalCambio” = 8
+
+            “ubicacionVerticalCambio” = 8
+
+        }
+
+        “ubicacionHorizontalCambio”++
+
+        “ubicacionVerticalCambio”--
+
+    }
+
+“ubicacionHorizontalCambio” = ”ubicacionHorizontal”
+
+“ubicacionVerticalCambio” = ”ubicacionVertical”
+
+    repetir hasta que “ubicacionHorizontalCambio” == [1] o “ubicacionVerticalCambio” == [1] {
+
+        “verificarMovimiento” = función “Verificar movimiento válido de cada pieza” ()
+
+        si “verificarMovimento” != [2] && “ubicacionReyHorizontal” == ”ubicacionHorizontalCambio” && “ubicacionReyVertical” == ”ubicacionVerticalCambio” entonces{
+
+            imprimir “El rey está en jaque”
+
+            “ubicacionHorizontalCambio” = 8
+
+            “ubicacionVerticalCambio” = 8
+
+        }
+
+        “ubicacionHorizontalCambio”--
+
+        “ubicacionVerticalCambio”--
+
+    }
+
+Retornar 0
+
+}
+
