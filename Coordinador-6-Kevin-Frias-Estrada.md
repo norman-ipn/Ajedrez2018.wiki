@@ -21,7 +21,21 @@ imprimirTablero(   ){
 
 {
 
+recibirCoordenasIniciales(){
+
+}
+
 (MUY posible adiccion de nuevas funciones )
+
+## Estructura y retorno de funciones 
+
+|       Función           | Retorno | Parámetros Requeridos                                 |
+| :----------------:      | :-----: |:----------------------------------------------------: |
+| `recibir coordenadas`   | int     | Si es correcto el movimiento que se esta haciendo y de que casilla a que casilla se movera   *(int)*|
+| `imprimir tablero`      | int     | *int* de si esta correcto el movimento que se realizó |
+
+
+
 
 ### Variables Para iniciar un contador
 
