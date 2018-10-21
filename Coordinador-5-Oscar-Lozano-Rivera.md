@@ -116,7 +116,7 @@ Integrantes:
   <td>9.1.2 Saber si está en Jaque</td>
   <td>void</td>
   <td>verificarJaque</td>
-  <td>---</td>
+  <td>Int *(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.1.3 Si el rival se quiere rendir antes de que acabe o se tenga un jaque</td>
@@ -134,13 +134,13 @@ Integrantes:
   <td>9.2 Tablas</td>
   <td>void</td>
   <td>decidirEmpate</td>
-  <td>---</td>
+  <td>char *(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.2.1 Jaque Perpetuo</td>
   <td>void</td>
   <td>estarEnJaquePerpetuo</td>
-  <td>---</td>
+  <td>int *(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.2.2 Repetición de jugadas-</td>
@@ -152,19 +152,19 @@ Integrantes:
   <td>9.2.3 Ahogo del rey</td>
   <td>void</td>
   <td>ahogarAlRey</td>
-  <td>---</td>
+  <td>int *(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.2.4 Piezas Insuficientes (Rey vs Rey)</td>
   <td>void</td>
   <td>terminarPorPiezasInsuficientes</td>
-  <td>Int *(NombreVariable)</td>
+  <td>int *(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.2.4.1 Determinar el número de piezas que quedan en el juego</td>
   <td>void</td>
   <td>determinarNumeroDePiezas</td>
-  <td>Int *(NombreVariable)</td>
+  <td>int *(NombreVariable)</td>
 </tr>
 
 </table>
