@@ -115,8 +115,8 @@ Integrantes:
 <tr>
   <td>9.1.3 Si el rival se quiere rendir antes de que acabe o se tenga un jaque</td>
   <td>void</td>
-  <td></td>
   <td>salirPorRendicion</td>
+  <td>---</td>
 </tr>
 <tr>
   <td>9.1.3.1 Como decidir que quiero rendirme</td>
