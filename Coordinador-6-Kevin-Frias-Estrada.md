@@ -23,7 +23,12 @@ imprimirTablero(   ){
 
 (MUY posible adiccion de nuevas funciones )
 
+### Variables 
+
+- int contadorMovimiento = 0; 
+
 ## Nombramiento e Inicialización de Piezas: 
+
 
 ### Piezas iniciales Blancas
 - int torreBlanco1A1 = 0;
