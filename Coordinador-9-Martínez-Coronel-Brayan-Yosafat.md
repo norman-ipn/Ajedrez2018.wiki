@@ -16,8 +16,17 @@ Las funciones que están delimitadas en el archivo [AlgoritmiaAjedrez.odt](https
 - Mover la pieza indicada (**Jesús**)
 - Mostrar el tiempo restante (**Sin Asignar**)
 
+**Sujetas a cambios y adiciones**
 ## Estructura de las Funciones
-**Las funciones serán definidas el 18/10/2018**
+| Nombre de la Función | Tipo de dato de Retorno | Parámetros Requeridos |
+| :------------------: |:-----------------------:| :--------------------:|
+| cambiarTurno         | char                    |                       |
+| ingresarComando      |                         |                       |
+| indicarTurno         |                         |                       |
+| moverPiezaIndicada   |                         |                       |
+| mostrarTiempo        | vacío                   |                       |
+
+## Código de las Funciones
 ### Cambio de turno
     cambiarTurno(){
         
