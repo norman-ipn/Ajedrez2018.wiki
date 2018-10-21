@@ -21,21 +21,16 @@ imprimirTablero(   ){
 
 {
 
-recibirCoordenasIniciales(){
-
-}
-
 (MUY posible adiccion de nuevas funciones )
 
-## Estructura y retorno de funciones 
 
-|       Función           | Retorno | Parámetros Requeridos                                 |
-| :----------------:      | :-----: |:----------------------------------------------------: |
-| `recibir coordenadas`   | int     | Si es correcto el movimiento que se esta haciendo y de que casilla a que casilla se movera   *(int)*|
-| `imprimir tablero`      | int     | *int* de si esta correcto el movimento que se realizó |
+###  Estructura de las funciones
 
 
-
+| Nombre de las funciones     |  Parámetros                 |Tipo de retorno|
+| :-------------------------: | :------------------------:  | :-----------: |
+| `Recibircoordenas`          | int, la casilla de la pieza que quiere mover y la pieza y a donde la va a mover |     int      |
+| `Imprimir tablero` | int de confirmacion de que el movimiento es correcto por parte del equipo de movimeinto | void () solo impresion de el tablero |
 
 ### Variables Para iniciar un contador
 
