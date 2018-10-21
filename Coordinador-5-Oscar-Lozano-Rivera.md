@@ -158,13 +158,13 @@ Integrantes:
   <td>9.2.4 Piezas Insuficientes (Rey vs Rey)</td>
   <td>void</td>
   <td>terminarPorPiezasInsuficientes</td>
-  <td>---</td>
+  <td>Int *(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.2.4.1 Determinar el número de piezas que quedan en el juego</td>
   <td>void</td>
   <td>determinarNumeroDePiezas</td>
-  <td>Int</td>
+  <td>Int *(NombreVariable)</td>
 </tr>
 
 </table>
