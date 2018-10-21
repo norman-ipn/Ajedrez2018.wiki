@@ -24,7 +24,7 @@ Las funciones que están delimitadas en el archivo [AlgoritmiaAjedrez.odt](https
 | cambiarTurno       | char    | char turno                                                                       |
 | ingresarComando    | int     | char turno, char tipoComando                                                     |
 | indicarTurno       | void    | char turno                                                                       |
-| moverPiezaIndicada | void    | int coordenadaPieza, int filaPieza, int coordenadaMovimiento, int filaMovimiento |
+| moverPiezaIndicada | int     | int coordenadaPieza, int filaPieza, int coordenadaMovimiento, int filaMovimiento |
 | mostrarTiempo      | void    | int tiempo                                                                       |
 
 ## Código de las Funciones
