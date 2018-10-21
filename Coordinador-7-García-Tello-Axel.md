@@ -339,3 +339,23 @@ retornar 0;
 
 }
 
+## comerRey
+
+Nada “comerRey” ( texto “color” [b,n], entero “ubicacionHorizontal” [1-8], entero “ubicacionVertical” [1-8], apuntador entero “peonHorizontal1” [1-8], apuntador entero “peonVertical1” [1-8] texto “peonColor1” [b,n], ... //Hacer esto con todas las piezas del tablero){
+
+Sí “color” != ”peonColor1” && “ubicacionHorizontal” == dato del apuntador “peonHorizontal1” && “ubicacionVertical” == dato del apuntador “peonVertical1” entonces {
+
+Dato del apuntador “peonHorizontal1” = 0
+
+Dato del apuntador “peonVertical1” = 0
+
+}
+
+//Hacer esto con las demás piezas
+
+Retorno 0
+
+}
+
+//El código funciona igual en todas las funciones de este tipo
+
