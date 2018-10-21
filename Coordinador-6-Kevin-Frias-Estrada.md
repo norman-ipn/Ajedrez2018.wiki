@@ -21,16 +21,14 @@ imprimirTablero(   ){
 
 {
 
-(MUY posible adiccion de nuevas funciones )
 
-
-###  Estructura de las funciones
-
+###Estructura de las funciones
 
 | Nombre de las funciones     |  Parámetros                 |Tipo de retorno|
 | :-------------------------: | :------------------------:  | :-----------: |
 | `Recibircoordenas`          | int, la casilla de la pieza que quiere mover y la pieza y a donde la va a mover |     int      |
 | `Imprimir tablero` | int de confirmacion de que el movimiento es correcto por parte del equipo de movimeinto | void () solo impresion de el tablero |
+
 
 ### Variables Para iniciar un contador
 
