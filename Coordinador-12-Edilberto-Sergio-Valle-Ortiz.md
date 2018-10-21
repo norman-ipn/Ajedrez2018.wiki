@@ -10,7 +10,7 @@ Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆
 ## Condiciones para ganar/empatar/perder
 # Lista de funciones:
 | Nombre                      | Nombre de la función       |  Parámetros  |Tipo de retorno|
-| :-------------------------  | :------------------------: |:---------:   |--------------:|
+| :-------------------------  | :------------------------: |:---------:   | ------------: |
 | `Jaque Mate`                | validarJaqueMate           |              |     int       |
 | `Rendirse`                  | cederElJuego               |              |     int       |
 | `Reiniciar`                 | reiniciar                  |              |     int       |
