@@ -73,7 +73,7 @@ char colorPeon
 
 int **coronar**(  
 int colorPeon,  
-int piezaACambiar,  
+int* piezaACambiar,  
 int filaInicialReyEnemigo,  
 int columnaInicialReyEnemigo  
 ){}
