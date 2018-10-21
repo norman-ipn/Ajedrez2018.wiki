@@ -33,6 +33,14 @@ imprimirTablero(   ){
 - int torreBlanco2 = 0;
 - int caballoBlanco2 = 0;
 - int alfilBlanco2 = 0;
+- int peonBlacno1 = 0;
+- int peonBlacno2 = 0;
+- int peonBlacno3 = 0;
+- int peonBlacno4 = 0;
+- int peonBlacno5 = 0;
+- int peonBlacno6 = 0;
+- int peonBlacno7 = 0;
+- int peonBlacno8 = 0;
 
 
 - int torreNegro1 = 0;
@@ -43,5 +51,22 @@ imprimirTablero(   ){
 - int torreNegro2 = 0;
 - int caballoNegro2 = 0;
 - int alfilNegro2 = 0;
+- int peonNegro1 = 0;
+- int peonNegro2 = 0;
+- int peonNegro3 = 0;
+- int peonNegro4 = 0;
+- int peonNegro5 = 0;
+- int peonNegro6 = 0;
+- int peonNegro7 = 0;
+- int peonNegro8 = 0;
 
+- int torreNegro3 = 0;
+- int torreNegro3 = 0;
+- int torreNegro3 = 0;
+- int caballoNegro3 = 0;
+- int alfilBlanco3 = 0;
+- int reinaNegro = 0;
+- int torreNegro4 = 0;
+- int caballoNegro4 = 0;
+- int alfilNegro4 = 0;
  
