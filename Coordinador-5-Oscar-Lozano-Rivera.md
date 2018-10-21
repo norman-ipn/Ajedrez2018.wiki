@@ -35,38 +35,90 @@ Integrantes:
 
 
 <html>
-<h1>Funciones</h1> 
+<h1>Funciones (8)</h1> 
 <table>
 <tr>
-  <td><strong>Funcion</strong></td>
+  <td><strong>Función</strong></td>
+  <td><strong>Tipo de retorno</strong></td>
   <td><strong>Nombre de la funcion</strong></td>
-  <td><strong>tipo de retorno</strong></td>
+  <td><strong>Parámetros</strong></td>
 </tr>
 <tr>
   <td>---</td>
-  <td>--</td>
   <td>void</td>
+  <td>--</td>
+  <td>---</td>
 </tr>
 <tr>
   <td>---</td>
-  <td>--</td>
   <td>void</td>
-</tr> 
-<tr>
+  <td>--</td>
   <td>---</td>
-  <td>--</td>
-  <td>void</td>
 </tr>
 <tr>
   <td>---</td>
-  <td>--</td>
   <td>void</td>
+  <td>--</td>
+  <td>---</td>
 </tr>
 <tr>
   <td>---</td>
-  <td>--</td>
   <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>---</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
 </tr>
 </table>
 </html>
+
+
+
+
+<html>
+<h1>Funciones (9)</h1> 
+<table>
+<tr>
+  <td><strong>Función</strong></td>
+  <td><strong>Tipo de retorno</strong></td>
+  <td><strong>Nombre de la funcion</strong></td>
+  <td><strong>Parámetros</strong></td>
+</tr>
+<tr>
+  <td>---</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>---</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>---</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>---</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>---</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+</table>
+</html>
+
 
