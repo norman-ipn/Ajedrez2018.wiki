@@ -359,3 +359,21 @@ Retorno 0
 
 //El código funciona igual en todas las funciones de este tipo
 
+## detectarJaqueRey
+
+nada “detectarJaqueRey” (%%Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)%%){
+
+    función “hacerJaquePeon” (entero “ubicacionHorizontal” [1-8], entero “ubicacionVertical” [1-8], entero “ubicacionReyHorizontal” [1-8], entero “ubicacionReyVertical” [1-8]) //hacer esto con todos peones del tablero
+
+    función “hacerJaqueTorre” (entero “ubicacionHorizontal” [1-8], entero “ubicacionVertical” [1-8], entero “ubicacionReyHorizontal” [1-8], entero “ubicacionReyVertical” [1-8]) //hacer esto con todas las torres del tablero
+
+    función “hacerJaqueCaballo” (entero “ubicacionHorizontal” [1-8], entero “ubicacionVertical” [1-8], entero “ubicacionReyHorizontal” [1-8], entero “ubicacionReyVertical” [1-8]) //hacer esto con todos los caballos del tablero
+
+    función “hacerJaqueAlfil” (entero “ubicacionHorizontal” [1-8], entero “ubicacionVertical” [1-8], entero “ubicacionReyHorizontal” [1-8], entero “ubicacionReyVertical” [1-8]) //hacer esto con todos los alfiles del tablero
+
+    función “hacerJaqueReina” (entero “ubicacionHorizontal” [1-8], entero “ubicacionVertical” [1-8], entero “ubicacionReyHorizontal” [1-8], entero “ubicacionReyVertical” [1-8]) //hacer esto con todas las reinas del tablero
+
+retornar 0;
+
+}
+
