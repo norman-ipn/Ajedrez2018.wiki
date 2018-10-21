@@ -107,6 +107,12 @@ Integrantes:
   <td>---</td>
 </tr>
 <tr>
+  <td>9.1.1.1 Saber si puede capturar a la pieza que lo puso en jaque</td>
+  <td>void</td>
+  <td>capturarPiezaQueHizoJaque</td>
+  <td>---</td>
+</tr>
+<tr>
   <td>9.1.2 Saber si está en Jaque</td>
   <td>void</td>
   <td>verificarJaque</td>
