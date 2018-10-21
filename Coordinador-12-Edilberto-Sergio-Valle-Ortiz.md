@@ -13,7 +13,7 @@ Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆
 | :-------------------------: | :------------------------: |:---------:   | :-----------: |
 | `Jaque Mate`                | validarJaqueMate           |              |     int       |
 | `Rendirse`                  | cederElJuego               |              |     int       |
-| `Reiniciar`                 | reiniciar                  |              |     int       |
+| `Reiniciar`                 | reiniciar                  |     void     |     int       |
 | `Movimientos limite`        | validarLimiteDeMovimientos |              |     int       |
 | `Tablas por ahogado`        | validarTablasPorAhogado    |              |     int       |
 | `Insuficiencia de material` | validarPiezasSuficientes   |              |     int       |
