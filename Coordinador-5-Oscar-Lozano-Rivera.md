@@ -33,5 +33,5 @@ Integrantes:
 #### 9.2.4.1 Determinar el número de piezas que quedan en el juego
 
 
-{| Tipo de retorno | Nombre de la función       | Parámetros    |}
+| Tipo de retorno | Nombre de la función       | Parámetros    |
 
