@@ -99,7 +99,7 @@ int filaReyEnemigo,
 int columnaReyEnemigo   
 ){}
 
-int **comerTorre**(
+int **comerTorre**(  
 int* filaInicialTorre,  
 int* columnaInicialTorre,  
 int filaPiezaAComer,  
