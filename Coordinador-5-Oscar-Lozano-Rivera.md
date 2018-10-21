@@ -19,7 +19,7 @@ Integrantes:
 #### 8.2.1 Cambio de jugador al mover
 #### 8.2.1.1 Como saber si el jugador ya movió
 
-## _9.   Delimitar un movimiento por jugador_
+## _9.   Condiciones para fin de partida_
 ### 9.1 Jaque Mate
 #### 9.1.1 Saber si puede salir del Jaque o no
 #### 9.1.2 Saber si está en Jaque
@@ -35,7 +35,7 @@ Integrantes:
 
 
 <html>
-<h1>Funciones (8)</h1> 
+<h1>Funciones: 8.Delimitar un movimiento por jugador</h1> 
 <table>
 <tr>
   <td><strong>Función</strong></td>
@@ -44,33 +44,39 @@ Integrantes:
   <td><strong>Parámetros</strong></td>
 </tr>
 <tr>
+  <td>8.1 Establecer Turnos</td>
+  <td>void</td>
+  <td>establecerTurno</td>
   <td>---</td>
+</tr>
+<tr>
+  <td>8.1.1 El jugador con las piezas blancas inicia el juego</td>
+  <td>void</td>
+  <td>iniciarJuegoConBlancas</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>8.1.2 Como saber si el jugador ya movió</td>
+  <td>void</td>
+  <td>saberCuandoYaMovio</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>8.2 Limitar un movimiento por turno</td>
+  <td>void</td>
+  <td>limitarMovimiento</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>8.2.1 Cambio de jugador al mover</td>
   <td>void</td>
   <td>--</td>
   <td>---</td>
 </tr>
 <tr>
-  <td>---</td>
+  <td>8.2.1.1 Como saber si el jugador ya movió</td>
   <td>void</td>
-  <td>--</td>
-  <td>---</td>
-</tr>
-<tr>
-  <td>---</td>
-  <td>void</td>
-  <td>--</td>
-  <td>---</td>
-</tr>
-<tr>
-  <td>---</td>
-  <td>void</td>
-  <td>--</td>
-  <td>---</td>
-</tr>
-<tr>
-  <td>---</td>
-  <td>void</td>
-  <td>--</td>
+  <td>saberCuandoYaMovio</td>
   <td>---</td>
 </tr>
 </table>
@@ -80,7 +86,7 @@ Integrantes:
 
 
 <html>
-<h1>Funciones (9)</h1> 
+<h1>Funciones: 9.Condiciones para fin de partida</h1> 
 <table>
 <tr>
   <td><strong>Función</strong></td>
@@ -89,35 +95,72 @@ Integrantes:
   <td><strong>Parámetros</strong></td>
 </tr>
 <tr>
-  <td>---</td>
+  <td>9.1 Jaque Mate</td>
   <td>void</td>
   <td>--</td>
   <td>---</td>
 </tr>
 <tr>
-  <td>---</td>
+  <td>9.1.1 Saber si puede salir del Jaque o no</td>
   <td>void</td>
   <td>--</td>
   <td>---</td>
 </tr>
 <tr>
-  <td>---</td>
+  <td>9.1.2 Saber si está en Jaque</td>
   <td>void</td>
   <td>--</td>
   <td>---</td>
 </tr>
 <tr>
-  <td>---</td>
+  <td>9.1.3 Si el rival se quiere rendir antes de que acabe o se tenga un jaque</td>
   <td>void</td>
   <td>--</td>
   <td>---</td>
 </tr>
 <tr>
-  <td>---</td>
+  <td>9.1.3.1 Como decidir que quiero rendirme</td>
   <td>void</td>
   <td>--</td>
   <td>---</td>
 </tr>
+<tr>
+  <td>9.2 Tablas</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>9.2.1 Jaque Perpetuo</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>9.2.2 Repetición de jugadas-</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>9.2.3 Ahogo del rey</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>9.2.4 Piezas Insuficientes (Rey vs Rey)</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+<tr>
+  <td>9.2.4.1 Determinar el número de piezas que quedan en el juego</td>
+  <td>void</td>
+  <td>--</td>
+  <td>---</td>
+</tr>
+
 </table>
 </html>
 
