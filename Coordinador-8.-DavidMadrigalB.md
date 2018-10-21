@@ -41,7 +41,9 @@ int **moverPeon**(
 int* filaInicialPeon,  
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
-int columnaDestinoPeon  
+int columnaDestinoPeon,  
+int filaInicialRey,  
+int columnaInicialRey  
 ){} 
 
 int **comerPeon**(  
@@ -49,7 +51,9 @@ int* filaInicialPeon,
 int* columnaInicialPeon,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-int colorPeon  
+int colorPeon,  
+int filaInicialRey,  
+int columnaInicialRey  
 ){} 
 
 int **moverInicialmentePeon**(  
@@ -69,11 +73,17 @@ char colorPeon
 
 int **coronar**(  
 int colorPeon,  
-int piezaACambiar  
+int piezaACambiar,  
+int filaInicialRey,  
+int columnaInicialRey  
 ){}
 
-int **hacerJaquePeon**(  
-
+int **hacerJaquePeon**( 
+int filaInicialPeon,  
+int columnaInicialPeon,  
+char colorTorre,  
+int filaInicialRey,  
+int columnaInicialRey  
 ){}
 
 int **moverTorre**(  
@@ -88,7 +98,9 @@ int* filaInicialTorre,
 int* columnaInicialTorre,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-int colorTorre  
+int colorTorre,  
+int filaInicialRey,  
+int columnaInicialRey  
 ){}
 
 int **validarMovimientoTorre**(  
@@ -100,14 +112,20 @@ char colorTorre
 ){}
 
 int **hacerJaqueTorre**(
-
+int filaInicialTorre,  
+int columnaInicialTorre,  
+char colorTorre,  
+int filaInicialRey,  
+int columnaInicialRey  
 ){}
 
 int **moverCaballo**(  
 int* filaInicialCaballo,  
 int* columnaInicialCaballo,  
 int filaDestinoCaballo,  
-int columnaDestinoCaballo   
+int columnaDestinoCaballo,  
+int filaInicialRey,  
+int columnaInicialRey  
 ){}
 
 int **comerCaballo**(  
@@ -115,7 +133,9 @@ int* filaInicialCaballo,
 int* columnaInicialCaballo,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-int colorCaballo  
+int colorCaballo,  
+int filaInicialRey,  
+int columnaInicialRey  
 ){}
 
 int **validarMovimientoCaballo**(  
@@ -127,5 +147,9 @@ char colorCaballo
 ){}
 
 int **hacerJaqueCaballo**(  
-
+int filaInicialCaballo,  
+int columnaInicialCaballo,  
+char colorCaballo,  
+int filaInicialRey,  
+int columnaInicialRey  
 ){}
