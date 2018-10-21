@@ -45,7 +45,7 @@ imprimirTablero(   ){
 
 - int torreNegro1 = 0;
 - int caballoNegro1 = 0;
-- int alfilBlanco1 = 0;
+- int alfilNegro1 = 0;
 - int reinaNegro = 0;
 - int reyNegro = 0;
 - int torreNegro2 = 0;
@@ -60,13 +60,49 @@ imprimirTablero(   ){
 - int peonNegro7 = 0;
 - int peonNegro8 = 0;
 
-- int torreNegro3 = 0;
-- int torreNegro3 = 0;
-- int torreNegro3 = 0;
-- int caballoNegro3 = 0;
-- int alfilBlanco3 = 0;
-- int reinaNegro = 0;
-- int torreNegro4 = 0;
-- int caballoNegro4 = 0;
-- int alfilNegro4 = 0;
+- int torreNegroExtra1 = 0;
+- int torreNegroExtra2 = 0;
+- int torreNegroExtra3 = 0;
+- int torreNegroExtra4 = 0;
+- int torreNegroExtra5 = 0;
+- int torreNegroExtra6 = 0;
+- int torreNegroExtra7 = 0;
+- int torreNegroExtra8 = 0;
+
+- int caballoNegroExtra1 = 0;
+- int caballoNegroExtra2 = 0;
+- int caballoNegroExtra3 = 0;
+- int caballoNegroExtra4 = 0;
+- int caballoNegroExtra5 = 0;
+- int caballoNegroExtra6 = 0;
+- int caballoNegroExtra7 = 0;
+- int caballoNegroExtra8 = 0;
+
+- int alfilNegroExtra1 = 0;
+- int alfilNegroExtra2 = 0;
+- int alfilNegroExtra3 = 0;
+- int alfilNegroExtra4 = 0;
+- int alfilNegroExtra5 = 0;
+- int alfilNegroExtra6 = 0;
+- int alfilNegroExtra7 = 0;
+- int alfilNegroExtra8 = 0;
+
+- int reinaNegroEXtra1 = 0;
+- int reinaNegroEXtra2 = 0;
+- int reinaNegroEXtra3 = 0;
+- int reinaNegroEXtra4 = 0;
+- int reinaNegroEXtra5 = 0;
+- int reinaNegroEXtra6 = 0;
+- int reinaNegroEXtra7 = 0;
+- int reinaNegroEXtra8 = 0;
+
+
+
+
+- int torreBlancoExtra1 = 0;
+- int torreBlancoExtra1 = 0;
+- int torreBlancoExtra1 = 0;
+- int torreBlancoExtra1 = 0;
+- int torreBlancoExtra1 = 0;
+- int torreBlancoExtra1 = 0;
  
