@@ -377,3 +377,103 @@ retornar 0;
 
 }
 
+## moverReina
+
+nada “moverReina” ( texto “color” [b,N], apuntador entero “ubicacionHorizontal” [1-8], apuntador entero “ubicacionVertical” [1-8], entero “lugaresMover”, entero “direccion” [1: derecho-frente, 2: izquierdo-frente, 3: derecho-atrás, 4: izquierdo-atrás, 5: frente, 6: atrás, 7: izquierda, 8: derecha ], %%Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)%%){
+
+entero “verificarMovimiento”
+
+“verificarMovimiento”= función “Verificar movimiento válido de cada pieza” ()
+
+si “verificarMovimiento” es igual a [1] {
+
+        imprimir “No se puede realizar el movimiento”
+
+}
+
+Pero si no {
+
+    si “direccion” es igual a [1] entonces{
+
+        dato del apuntador “ubicacionHorizontal” += ”lugaresMover”
+
+        dato del apuntador “ubicacionVertical” += ”lugaresMover”
+
+    }
+
+    pero si “direccion” es igual a [2] entonces{
+
+        dato del apuntador “ubicacionHorizontal” -= ”lugaresMover”
+
+        dato del apuntador “ubicacionVertical” += ”lugaresMover”
+
+    }
+
+    pero si “direccion” es igual a [3] entonces{
+
+        dato del apuntador “ubicacionHorizontal” += ”lugaresMover”
+
+        dato del apuntador “ubicacionVertical” -= ”lugaresMover”
+
+    }
+
+    pero si “direccion” es igual a [4] entonces{
+
+        dato del apuntador “ubicacionHorizontal” -= ”lugaresMover”
+
+        dato del apuntador “ubicacionVertical” -= ”lugaresMover”
+
+    }
+
+    pero si “direccion” es igual a [5] entonces{
+
+        dato del apuntador “ubicacionVertical” += ”lugaresMover”
+
+    }
+
+    pero si “direccion” es igual a [6] entonces{
+
+        dato del apuntador “ubicacionVertical” -= ”lugaresMover”
+
+    }
+
+    pero si “direccion” es igual a [7] entonces{
+
+        dato del apuntador “ubicacionHorizontal” -= ”lugaresMover”
+
+    }
+
+    pero si “direccion” es igual a [8] entonces{    
+
+        dato del apuntador “ubicacionHorizontal” += ”lugaresMover”
+
+    }
+
+    si no es ninguna{
+
+            imprimir “esta dando una dirección incorrecta”
+
+}
+
+Si “verificarMovimiento“ es igual a [2] {
+
+            función “imprimirTabl”()
+
+}
+
+pero si “verificarMovimiento” es igual a [3] {
+
+    función “comerReina”(“color”, dato del apuntador “ubicacionHorizontal”, dato del apuntador “ubicacionVertical”, %%Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)%%)
+
+    función “ImprimirTabl”()
+
+}
+
+        función “detectarJaqueRey”()
+
+}
+
+Retornar 0
+
+}
+
