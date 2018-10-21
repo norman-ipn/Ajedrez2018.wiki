@@ -64,7 +64,7 @@ int* filaInicialPeon,
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
 int columnaDestinoPeon,  
-int colorPeon     
+char colorPeon     
 ){}
 
 int **coronar**(  
@@ -72,7 +72,7 @@ int colorPeon,
 int piezaACambiar  
 ){}
 
-(sin definir) **hacerJaquePeon**(  
+int **hacerJaquePeon**(  
 
 ){}
 
@@ -96,10 +96,10 @@ int* filaInicialTorre,
 int* columnaInicialTorre,  
 int filaDestinoTorre,  
 int columnaDestinoTorre,   
-int colorTorre   
+char colorTorre   
 ){}
 
-(sin definir) **hacerJaqueTorre**(
+int **hacerJaqueTorre**(
 
 ){}
 
@@ -123,9 +123,9 @@ int* filaInicialCaballo,
 int* columnaInicialCaballo,  
 int filaDestinoCaballo,  
 int columnaDestinoCaballo,   
-int colorCaballo   
+char colorCaballo   
 ){}
 
-(sin definir) **hacerJaqueCaballo**(  
+int **hacerJaqueCaballo**(  
 
 ){}
