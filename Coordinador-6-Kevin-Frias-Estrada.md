@@ -26,22 +26,22 @@ imprimirTablero(   ){
 ## Nombramiento e Inicialización de Piezas: 
 
 ### Piezas iniciales Blancas
-- int torreBlanco1 = 0;
-- int caballoBlanco1 = 0;
-- int alfilBlanco1 = 0;
-- int reinaBlanco = 0;
-- int reyBlanco = 0;
-- int torreBlanco2 = 0;
-- int caballoBlanco2 = 0;
-- int alfilBlanco2 = 0;
-- int peonBlacno1 = 0;
-- int peonBlacno2 = 0;
-- int peonBlacno3 = 0;
-- int peonBlacno4 = 0;
-- int peonBlacno5 = 0;
-- int peonBlacno6 = 0;
-- int peonBlacno7 = 0;
-- int peonBlacno8 = 0;
+- int torreBlanco1A1 = 0;
+- int caballoBlanco1B1 = 0;
+- int alfilBlanco1C1 = 0;
+- int reinaBlancoD1 = 0;
+- int reyBlancoE1 = 0;
+- int torreBlanco2H1 = 0;
+- int caballoBlanco2G1 = 0;
+- int alfilBlanco2F1 = 0;
+- int peonBlacno1A2 = 0;
+- int peonBlacno2B2 = 0;
+- int peonBlacno3C2 = 0;
+- int peonBlacno4D2 = 0;
+- int peonBlacno5E2 = 0;
+- int peonBlacno6F2 = 0;
+- int peonBlacno7G2 = 0;
+- int peonBlacno8H2 = 0;
 
 
 ### Piezas Extra Blancas
@@ -60,22 +60,22 @@ imprimirTablero(   ){
 
 
 ### Piezas Iniciales Negras
-- int torreNegro1 = 0;
-- int caballoNegro1 = 0;
-- int alfilNegro1 = 0;
-- int reinaNegro = 0;
-- int reyNegro = 0;
-- int torreNegro2 = 0;
-- int caballoNegro2 = 0;
-- int alfilNegro2 = 0;
-- int peonNegro1 = 0;
-- int peonNegro2 = 0;
-- int peonNegro3 = 0;
-- int peonNegro4 = 0;
-- int peonNegro5 = 0;
-- int peonNegro6 = 0;
-- int peonNegro7 = 0;
-- int peonNegro8 = 0;
+- int torreNegro1H8 = 0;
+- int caballoNegro1G8 = 0;
+- int alfilNegro1F8 = 0;
+- int reinaNegroE8 = 0;
+- int reyNegroD8 = 0;
+- int torreNegro2A8 = 0;
+- int caballoNegro2B8 = 0;
+- int alfilNegro2C8 = 0;
+- int peonNegro1H7 = 0;
+- int peonNegro2G7 = 0;
+- int peonNegro3F7 = 0;
+- int peonNegro4E7 = 0;
+- int peonNegro5D7 = 0;
+- int peonNegro6C7 = 0;
+- int peonNegro7B7 = 0;
+- int peonNegro8A7 = 0;
 
 ### Piezas Extra Negras
 
