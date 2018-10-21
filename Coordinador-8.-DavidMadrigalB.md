@@ -20,20 +20,20 @@ Funciones Peón:
 * moverPeon();
 * comerPeon();
 * moverInicialmentePeon();
-* verficarMovimientoPeon();
+* validarMovimientoPeon();
 * coronar();
 * hacerJaquePeon();
 
 Funciones Torre:
 * moverTorre();
 * comerTorre();
-* verficarMovimientoTorre();
+* validarMovimientoTorre();
 * hacerJaqueTorre();
 
 Funciones Caballo:
 * moverCaballo();
 * comerCaballo();
-* verficarMovimientoCaballo();
+* validarMovimientoCaballo();
 * hacerJaqueCaballo();
 
 # Funciones Definidas (Todavía está en discusión en el equipo).
@@ -48,8 +48,8 @@ int **comerPeon**(
 int* filaInicialPeon,  
 int* columnaInicialPeon,  
 int filaPiezaAComer,  
-int columnapiezaAmer,  
-colorPeon (sin definir)  
+int columnaPiezaAComer,  
+int colorPeon  
 ){} 
 
 int **moverInicialmentePeon**(  
@@ -59,8 +59,17 @@ int filaDestinoPeon,
 int columnaDestinoPeon  
 ){}
 
-(sin definir) **coronar**(  
+int **validarMovimientoPeon**(  
+int* filaInicialPeon,  
+int* columnaInicialPeon,  
+int filaDestinoPeon,  
+int columnaDestinoPeon 
+int colorPeon 
+){}
 
+int **coronar**(  
+int colorPeon,
+int piezaACambiar
 ){}
 
 (sin definir) **hacerJaquePeon**(  
