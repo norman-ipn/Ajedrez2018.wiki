@@ -36,6 +36,234 @@ comerReina
 
 hacerJaqueReina
 
+## Entradas y salidas de cada función
+
+**moverAlfil**
+
+_Entradas_
+
+apuntador entero "ubicacionHorizontal" [1-8]
+
+apuntador entero "ubicacionVertical" [1-8]
+
+numero entero "lugaresMover"
+
+numero entero "direccion" [1: derecho-frente, 2: izquierdo-frente, 3: derecho-atras, 4: izquierdo-atras]
+
+_Dependencias de otras funciones_
+
+Verificar movimiento válido de cada pieza () (Nombre sin definir aun)
+
+imprimirTabl()
+
+comerAlfil()
+
+detectarJaqueRey()
+
+_Datos a necesitar para usar otras funciones_
+
+texto "color" [b,n]
+
+Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
+
+(A considerar posibles cambios)
+
+_Acciones_
+
+Mueve la pieza de casilla y manda a imprimir el tablero.
+
+En caso de no poder mover la pieza manda un mensaje de error.
+
+Si se puede comer una pieza llama a la funcion encargada de ello.
+
+Por ultimo llama a la funcion que detectar si el rey esta en jaque.
+
+**comerAlfil**
+
+_Entradas_
+
+texto "color" [b,n]
+
+numero entero "ubicacionHorizontal" [1-8]
+
+numero entero "ubicacionVertical" [1-8]
+
+Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
+
+_Acciones_
+
+Cambia las coordenadas de la pieza comida a [0,0] marcandola como eliminada
+
+**hacerJaqueAlfil**
+
+_Entradas_
+
+numero entero "ubicacionHorizontal" [1-8]
+
+numero entero "ubicacionVertical" [1-8]
+
+numero entero "ubicacionReyHorizontal" [1-8]
+
+numero entero "ubicacionReyVerical" [1-8]
+
+_Dependencias de otras funciones_
+
+Verificar movimiento válido de cada pieza () (Nombre sin definir aun)
+
+_Acciones_
+
+Manda a imprimir un mensaje de error si el rey esta en jaque
+
+**moverRey**
+
+_Entradas_
+
+Apuntador entero "ubicacionHorizontal" [1-8]
+
+Apuntador entero "ubicacionVertical" [1-8]
+
+Numero entero "direccion" [1: derecho-frente, 2: izquierdo-frente, 3: derecho-atrás, 4: izquierdo-atrás, 5: frente, 6: atrás, 7: izquierda, 8: derecha]
+
+_Dependencias de otras funciones_
+
+Verificar movimiento válido de cada pieza () (Nombre sin definir aun)
+
+imprimirTabl()
+
+comerRey()
+
+detectarJaqueRey()
+
+_Datos a necesitar para usar otras funciones_
+
+texto "color" [b,n]
+
+Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
+
+(A considerar posibles cambios)
+
+_Acciones_
+
+Mueve la pieza de casilla y manda a imprimir el tablero.
+
+En caso de no poder mover la pieza manda un mensaje de error.
+
+Si se puede comer una pieza llama a la funcion encargada de ello.
+
+Por ultimo llama a la funcion que detectar si el rey esta en jaque.
+
+**comerRey**
+
+_Entradas_
+
+texto "color" [b,n]
+
+numero entero "ubicacionHorizontal" [1-8]
+
+numero entero "ubicacionVerical" [1-8]
+
+Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
+
+_Acciones_
+
+Cambia las coordenadas de la pieza comida a [0,0] marcandola como eliminada
+
+**detectarJaqueRey**
+
+_Entradas_
+
+Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
+
+_Dependencia de otras funciones_
+
+hacerJaquePeon()
+
+hacerJaqueTorre()
+
+hacerJaqueCaballo()
+
+hacerJaqueAlfil()
+
+hacerJaqueReina()
+
+_Acciones_
+
+(Las acciones dependen de las funciones llamadas)
+
+**moverReina**
+
+_Entradas_
+
+Apuntador entero "ubicacionHorizontal" [1-8]
+
+Apuntador entero "ubicacionVertical" [1-8]
+
+Numero entero "lugaresMover"
+
+Numero entero "direccion" [1: derecho-frente, 2: izquierdo-frente, 3: derecho-atrás, 4: izquierdo-atrás, 5: frente, 6: atrás, 7: izquierda, 8: derecha ]
+
+_Dependencias de otras funciones_
+
+Verificar movimiento válido de cada pieza () (Nombre sin definir aun)
+
+imprimirTabl()
+
+comerReina()
+
+detectarJaqueRey()
+
+_Datos a necesitar para usar otras funciones_
+
+texto "color" [b,n]
+
+Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
+
+_Acciones_
+
+Mueve la pieza de casilla y manda a imprimir el tablero.
+
+En caso de no poder mover la pieza manda un mensaje de error.
+
+Si se puede comer una pieza llama a la funcion encargada de ello.
+
+Por ultimo llama a la funcion que detectar si el rey esta en jaque.
+
+**comerReina**
+
+_Entradas_
+
+texto "color" [b,n]
+
+numero entero "ubicacionHorizontal" [1-8]
+
+numero entero "ubicacionVerical" [1-8]
+
+Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
+
+_Acciones_
+
+Cambia las coordenadas de la pieza comida a [0,0] marcandola como eliminada
+
+**hacerJaqueReina**
+
+_Entradas_
+
+Numero entero "ubicacionHorizontal" [1-8]
+
+Numero entero "ubicacionVertical" [1-8]
+
+Numero entero "ubicacionReyHorizontal" [1-8]
+
+Numero entero "ubicacionReyVertical" [1-8]
+
+_Dependencias con otra funciones_
+
+Verificar movimiento válido de cada pieza () (Nombre sin definir aun)
+
+_Acciones_
+
+Da un mensaje de error si el rey esta en jaque
+
 ## Pseudocodigo
 
 ### moverAlfil
