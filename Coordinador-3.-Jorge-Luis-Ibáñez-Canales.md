@@ -25,5 +25,6 @@
 | Nombre                      | Nombre de la función       |  Parámetros  |Tipo de retorno|
 | :-------------------------: | :------------------------: |:---------:   | :-----------: |
 | Imprimir el Tablero       | imprimirTablero            |              |           |
-| Guardar posición de pieza` | guardarPosición            | Pieza (aún no se discute con qué tipo de dato se manejarán)          |            |
+| Posicionar las piezas | posicionPiezas  |          |              |  
+| Guardar posición de pieza | guardarPosición            | Pieza (aún no se discute con qué tipo de dato se manejarán)          |            |
 
