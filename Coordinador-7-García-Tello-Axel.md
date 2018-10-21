@@ -144,7 +144,7 @@ Entero “ubicacionHorizontalCambio” = ”ubicacionHorizontal”
 
 Entero “ubicacionVerticalCambio” = ”ubicacionVertical”
 
-    repetir hasta que “ubicacionHorizontalCambio” == [8] o “ubicacionVerticalCambio” == [8]{
+repetir hasta que “ubicacionHorizontalCambio” == [8] o “ubicacionVerticalCambio” == [8]{
 
         “verificarMovimiento” = función “Verificar movimiento válido de cada pieza” ()
 
@@ -162,13 +162,13 @@ Entero “ubicacionVerticalCambio” = ”ubicacionVertical”
 
         “ubicacionVerticalCambio”++
 
-    }
+}
 
-     “ubicacionHorizontalCambio” = ”ubicacionHorizontal”
+“ubicacionHorizontalCambio” = ”ubicacionHorizontal”
 
-     “ubicacionVerticalCambio” = ”ubicacionVertical”
+“ubicacionVerticalCambio” = ”ubicacionVertical”
 
-    repetir hasta que “ubicacionHorizontalCambio” == [1] o “ubicacionVerticalCambio” == [8] {
+repetir hasta que “ubicacionHorizontalCambio” == [1] o “ubicacionVerticalCambio” == [8] {
 
         “verificarMovimiento” = función “Verificar movimiento válido de cada pieza” ()
 
@@ -186,13 +186,13 @@ Entero “ubicacionVerticalCambio” = ”ubicacionVertical”
 
         “ubicacionVerticalCambio”++
 
-    }
+}
 
-     “ubicacionHorizontalCambio” = ”ubicacionHorizontal”
+“ubicacionHorizontalCambio” = ”ubicacionHorizontal”
 
-     “ubicacionVerticalCambio” = ”ubicacionVertical”
+“ubicacionVerticalCambio” = ”ubicacionVertical”
 
-    repetir hasta que “ubicacionHorizontalCambio” == [8] o “ubicacionVerticalCambio” == [1] {
+repetir hasta que “ubicacionHorizontalCambio” == [8] o “ubicacionVerticalCambio” == [1] {
 
         “verificarMovimiento” = función “Verificar movimiento válido de cada pieza” ()
 
@@ -210,13 +210,13 @@ Entero “ubicacionVerticalCambio” = ”ubicacionVertical”
 
         “ubicacionVerticalCambio”--
 
-    }
+}
 
 “ubicacionHorizontalCambio” = ”ubicacionHorizontal”
 
 “ubicacionVerticalCambio” = ”ubicacionVertical”
 
-    repetir hasta que “ubicacionHorizontalCambio” == [1] o “ubicacionVerticalCambio” == [1] {
+repetir hasta que “ubicacionHorizontalCambio” == [1] o “ubicacionVerticalCambio” == [1] {
 
         “verificarMovimiento” = función “Verificar movimiento válido de cada pieza” ()
 
@@ -234,7 +234,7 @@ Entero “ubicacionVerticalCambio” = ”ubicacionVertical”
 
         “ubicacionVerticalCambio”--
 
-    }
+}
 
 Retornar 0
 
