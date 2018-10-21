@@ -12,8 +12,8 @@ Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆
 | Nombre                      | Nombre de la función       |  Parámetros  |Tipo de retorno|
 | :-------------------------: | :------------------------: |:---------:   | :-----------: |
 | `Jaque Mate`                | validarJaqueMate           |Posición de todas las piezas|     int       |
-| `Rendirse`                  | cederElJuego               |              |     int       |
-| `Reiniciar`                 | reiniciar                  |              |     int       |
+| `Rendirse`                  | cederElJuego               |             |     int       |
+| `Reiniciar`                 | reiniciar                  |Posición de todas las piezas|     int       |
 | `Movimientos limite`        | validarLimiteDeMovimientos | Numero de movimientos en los que no ha habido ninguna captura o movimiento de un peón y tipo de piezas que quedan por equipo.             |     int       |
 | `Tablas por ahogado`        | validarTablasPorAhogado    |Posición de las todas las piezas|     int       |
 | `Insuficiencia de material` | validarPiezasSuficientes   | Cantidad y tipo de piezas que quedan por equipo             |     int       |
