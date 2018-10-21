@@ -23,7 +23,7 @@ imprimirTablero(   ){
 
 (MUY posible adiccion de nuevas funciones )
 
-### Variables 
+### Variables Para iniciar un contador
 
 - int contadorMovimientoReyBlancoE1 = 0; 
 - int contadorMovimientoReyNegroD8 = 0; 
