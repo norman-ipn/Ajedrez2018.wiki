@@ -9,11 +9,11 @@ Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆
 # 
 ## Condiciones para ganar/empatar/perder
 # Lista de funciones:
-| Nombre  | Nombre de la función |  Parámetros  |   Tipo de retorno   |
-| :------------- | :-------------: |:---------: |--------:    |
-| `Jaque Mate`  | validarJaqueMate  |     |     |
-| `Rendirse`  | cederElJuego  |      |      |
-| `Reiniciar`  | reiniciar  |      |      |
-| `Movimientos limite`  | validarLimiteDeMovimientos  |     |    |
-| `Tablas por ahogado` | validarTablasPorAhogado  |     |     |
-| `Insuficiencia de material`  | validarPiezasSuficientes |    |     |
+| Nombre                      | Nombre de la función       |  Parámetros  |   Tipo de retorno   |
+| :-------------              | :-------------:            |:---------:   |--------:    |
+| `Jaque Mate`                | validarJaqueMate           |              |     |
+| `Rendirse`                  | cederElJuego               |              |    int  |
+| `Reiniciar`                 | reiniciar                  |              |   int   |
+| `Movimientos limite`        | validarLimiteDeMovimientos |              |    |
+| `Tablas por ahogado`        | validarTablasPorAhogado    |              |     |
+| `Insuficiencia de material` | validarPiezasSuficientes   |              |     |
