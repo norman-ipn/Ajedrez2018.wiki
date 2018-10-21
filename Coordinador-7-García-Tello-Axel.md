@@ -240,3 +240,102 @@ Retornar 0
 
 }
 
+## moverRey
+
+Nada “moverRey” (texto “color” [b,N], apuntador entero “ubicacionHorizontal” [1-8], apuntador entero “ubicacionVertical” [1-8], entero “direccion” [1: derecho-frente, 2: izquierdo-frente, 3: derecho-atrás, 4: izquierdo-atrás, 5: frente, 6: atrás, 7: izquierda, 8: derecha], %%Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)%%){
+
+Entero “verificarMovimiento”
+
+“verificarMovimiento”= función “Verificar movimiento válido de cada pieza” ()
+
+Si “verificarMovimiento” == [1] entonces {
+
+Imprimir “no se puede realizar el movimiento”
+
+}
+
+Pero si no{
+
+Si “direccion” == [1] entonces{
+
+    Dato del apuntador “ubicacionHorizontal”++
+
+    Dato del apuntador “ubicacionVertical”++
+
+}
+
+pero si “direccion” == [2] entonces{
+
+    Dato del apuntador “ubicacionHorizontal”--
+
+    Dato del apuntador “ubicacionVertical”++
+
+}
+
+pero si “direccion” == [3] entonces{
+
+    Dato del apuntador “ubicacionHorizontal”++
+
+    Dato del apuntador “ubicacionVertical”--
+
+}
+pero si “direccion” == [4] entonces{
+
+    Dato del apuntador “ubicacionHorizontal”--
+
+    Dato del apuntador “ubicacionVertical”--
+
+}
+
+pero si “direccion” == [5] entonces{
+
+    Dato del apuntador “ubicacionVertical”++
+
+}
+
+pero si “direccion” == [6] entonces{
+
+    Dato del apuntador “ubicacionVertical”--
+
+}
+
+pero si “direccion == [7] entonces{
+
+    Dato del apuntador “ubicacionHorizontal”--
+
+}
+
+pero si “direccion” == [8] entonces{
+
+    Dato del apuntador “ubicacionHorizontal”++
+
+}
+
+si no es ninguna{
+
+    imprimir “esta dando una dirección incorrecta”
+
+}
+
+Si “verificarMovimiento“ es igual a [2]{
+
+    función “imprimirTabl”()
+
+}
+
+pero si “verificarMovimiento” es igual a [3]{
+
+    función “comerRey”(“color”, dato del apuntador “ubicacionHorizontal”, dato del apuntador “ubicacionVertical”, %%Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)%%)
+
+    función “ImprimirTabl”()
+
+}
+
+función “detectarJaqueRey”()
+
+}
+
+retornar 0;
+
+}
+
