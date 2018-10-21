@@ -164,7 +164,7 @@ Integrantes:
   <td>9.2.4.1 Determinar el número de piezas que quedan en el juego</td>
   <td>void</td>
   <td>determinarNumeroDePiezas</td>
-  <td>---</td>
+  <td>Int</td>
 </tr>
 
 </table>
