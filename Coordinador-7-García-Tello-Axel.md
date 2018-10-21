@@ -40,15 +40,15 @@ hacerJaqueReina
 
 ### moverAlfil
 
-nada “moverAlfil” ( texto “color” [b,N], apuntador entero “ubicación horizontal” [1-8], apuntador entero “ubicación vertical” [1-8], entero “número de lugares a mover”, entero “dirección” [1: derecho frente, 2: izquierdo frente, 3: derecho atrás, 4: izquierdo atrás]){
+nada “moverAlfil” ( texto “color” [b,N], apuntador entero “ubicacionHorizontal” [1-8], apuntador entero “ubicacionVertical” [1-8], entero “lugaresMover”, entero “direccion” [1: derecho frente, 2: izquierdo frente, 3: derecho atrás, 4: izquierdo atrás], %%Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)%%){
 
-entero “verificar movimiento”
+entero “verificarMovimiento”
 
-“verificar movimiento”= funcion “Verificar movimiento válido de cada pieza” ()
+“verificarMovimiento”= función “Verificar movimiento válido de cada pieza” ()
 
-si “verificar movimiento” es igual a [1]{
+si “verificarMovimiento” es igual a [1]{
 
-    imprimir “No se puede realizar el movimiento”
+        imprimir “No se puede realizar el movimiento”
 
 }
 
@@ -56,56 +56,60 @@ Pero si no {
 
 si “direccion” es igual a [1] entonces{
 
-    dato del apuntador “ubicación vertical”= (dato del apuntador ”ubicacion vertical”)+”numero de lugares a mover”
+            dato del apuntador “ubicacionVertical” += ”lugaresMover”
 
-    dato del apuntador “ubicacion horizontal” = (dato del apuntador “ubicacion horizontal”) + “numero de lugares a mover”
+            dato del apuntador “ubicacionHorizontal” += “lugaresMover”
 
 }
 
 pero si “direccion” es igual a [2] entonces{
 
-    dato del apuntador “ubicación vertical”= (dato del apuntador ”ubicacion vertical”)+”numero de lugares a mover”
+            dato del apuntador “ubicacionVertical” += ”lugaresMover”
 
-    dato del apuntador “ubicación horizontal”= (dato del apuntador “ubicación horizontal”-”numero de lugares a mover”
+            dato del apuntador “ubicacionHorizontal” -= ”lugaresMover”
 
 }
 
 pero si “direccion” es igual a [3] entonces{
 
-    dato del apuntador “ubicación vertical”= (dato del apuntador ”ubicacion vertical”)-”numero de lugares a mover”
+            dato del apuntador “ubicacionVertical” -= ”lugaresMover”
 
-    dato del apuntador “ubicacion horizontal” = (dato del apuntador “ubicacion horizontal”) + “numero de lugares a mover”
+            dato del apuntador “ubicacionHorizontal” += “lugaresMover”
 
 }
 
 pero si “direccion” es igual a [4] entonces{
 
-    dato del apuntador “ubicación vertical”= (dato del apuntador ”ubicacion vertical”)-”numero de lugares a mover”
+            dato del apuntador “ubicacionVertical” -= ”lugaresMover”
 
-    dato del apuntador “ubicacion horizontal” = (dato del apuntador “ubicacion horizontal”) - “numero de lugares a mover”
+            dato del apuntador “ubicacionHorizontal” -= “lugaresMover”
 
 }
 
 si no es ninguna{
 
-    imprimir “esta dando una dirección incorrecta”
+            imprimir “esta dando una dirección incorrecta”
 
 }
 
-Si “verificar movimiento“ es igual a [2]{
+Si “verificarMovimiento“ es igual a [2]{
 
-    funcion “imprimirTabl”()
+            funcion “imprimirTabl”()
+
+}
+
+pero si “verificarMovimiento” es igual a [3]{
+
+funcion “comerAlfil”(“color”, dato del apuntador “ubicacionHorizontal”, dato del apuntador “ubicacionVertical”, %%Los 
+datos de todas las piezas (ubicación horizontal, ubicación vertical, color)%%)
+
+            funcion “ImprimirTabl”()
 
 }
 
-pero si “verificar movimiento” es igual a [3]{
+        función “detectarJaqueRey”()
 
-    funcion “comerAlfil”(“color”, dato del apuntador “ubicación horizontal”, dato del apuntador “ubicación vertical”)
-
-    funcion “ImprimirTabl”()
-}
-
-}
+    }
 
 retornar 0;
 
