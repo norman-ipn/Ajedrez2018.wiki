@@ -33,6 +33,6 @@ Integrantes:
 #### 9.2.4.1 Determinar el número de piezas que quedan en el juego
 
 
-| Tipo de retorno | Nombre de la función       | Parámetros    |
-| :-------------------------: | :------------------------: |:---------:   | :-----------: |
-| void            | estarEnJaque               | todos los punteros de las variables de las piezas de ajedez |
+| Tipo de retorno | Nombre de la función       | Parámetros    
+| :-------------------------: | :------------------------: |:---------:   | :-----------: 
+| void            | estarEnJaque               | todos los punteros de las variables de las piezas de ajedez 
