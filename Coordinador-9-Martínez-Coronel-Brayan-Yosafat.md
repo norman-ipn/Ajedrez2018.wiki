@@ -20,11 +20,11 @@ Las funciones que están delimitadas en el archivo [AlgoritmiaAjedrez.odt](https
 ## Estructura de las Funciones
 | Nombre de la Función | Tipo de dato de Retorno | Parámetros Requeridos |
 | :------------------: |:-----------------------:| :--------------------:|
-| cambiarTurno         | char                    |                       |
-| ingresarComando      |                         |                       |
-| indicarTurno         |                         |                       |
-| moverPiezaIndicada   |                         |                       |
-| mostrarTiempo        | vacío                   |                       |
+| cambiarTurno         | char                    | char turno            |
+| ingresarComando      | void                    |char turno, char tipoComando|
+| indicarTurno         | void                    | char turno            |
+| moverPiezaIndicada   | void                    | int coordenadaPieza, int filaPieza, int coordenadaMovimiento, int filaMovimiento|
+| mostrarTiempo        | void                    | int tiempo            |
 
 ## Código de las Funciones
 ### Cambio de turno
