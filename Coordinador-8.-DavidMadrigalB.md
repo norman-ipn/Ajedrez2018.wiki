@@ -63,7 +63,7 @@ int **validarMovimientoPeon**(
 int* filaInicialPeon,  
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
-int columnaDestinoPeon 
+int columnaDestinoPeon, 
 int colorPeon 
 ){}
 
@@ -84,7 +84,19 @@ int columnaDestinoTorre
 ){}
 
 int **comerTorre**(
+int* filaInicialTorre,  
+int* columnaInicialTorre,  
+int filaPiezaAComer,  
+int columnaPiezaAComer,  
+int colorTorre
+){}
 
+int **validarMovimientoTorre**(  
+int* filaInicialTorre,  
+int* columnaInicialTorre,  
+int filaDestinoTorre,  
+int columnaDestinoTorre, 
+int colorTorre 
 ){}
 
 (sin definir) **hacerJaqueTorre**(
@@ -99,7 +111,19 @@ int columnaDestinoCaballo
 ){}
 
 int **comerCaballo**(  
+int* filaInicialCaballo,  
+int* columnaInicialCaballo,  
+int filaPiezaAComer,  
+int columnaPiezaAComer,  
+int colorCaballo
+){}
 
+int **validarMovimientoCaballo**(  
+int* filaInicialCaballo,  
+int* columnaInicialCaballo,  
+int filaDestinoCaballo,  
+int columnaDestinoCaballo, 
+int colorCaballo 
 ){}
 
 (sin definir) **hacerJaqueCaballo**(  
