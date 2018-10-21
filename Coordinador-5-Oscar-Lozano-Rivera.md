@@ -10,7 +10,7 @@ Integrantes:
 
 
 # Módulos
-## 8.   Delimitar un movimiento por jugador
+## _8.   Delimitar un movimiento por jugador_
 ### 8.1 Establecer Turnos
 #### 8.1.1 El jugador con las piezas blancas inicia el juego
 #### 8.1.2 Como saber si el jugador ya movió
@@ -18,7 +18,7 @@ Integrantes:
 #### 8.2.1 Cambio de jugador al mover
 #### 8.2.1.1 Como saber si el jugador ya movió
 
-## 9.   Delimitar un movimiento por jugador
+## _9.   Delimitar un movimiento por jugador_
 ### 9.1 Jaque Mate
 #### 9.1.1 Saber si puede salir del Jaque o no
 #### 9.1.2 Saber si está en Jaque
