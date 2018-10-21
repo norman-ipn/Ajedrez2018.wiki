@@ -70,7 +70,7 @@ Integrantes:
 <tr>
   <td>8.2.1 Cambio de jugador al mover</td>
   <td>void</td>
-  <td>--</td>
+  <td>cambiarJugador</td>
   <td>---</td>
 </tr>
 <tr>
@@ -97,67 +97,67 @@ Integrantes:
 <tr>
   <td>9.1 Jaque Mate</td>
   <td>void</td>
-  <td>--</td>
+  <td>decidirJaque</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.1.1 Saber si puede salir del Jaque o no</td>
   <td>void</td>
-  <td>--</td>
+  <td>salirDelJaque</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.1.2 Saber si está en Jaque</td>
   <td>void</td>
-  <td>--</td>
+  <td>verificarJaque</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.1.3 Si el rival se quiere rendir antes de que acabe o se tenga un jaque</td>
   <td>void</td>
-  <td>--</td>
-  <td>---</td>
+  <td></td>
+  <td>salirPorRendicion</td>
 </tr>
 <tr>
   <td>9.1.3.1 Como decidir que quiero rendirme</td>
   <td>void</td>
-  <td>--</td>
+  <td>decidirRendicion</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.2 Tablas</td>
   <td>void</td>
-  <td>--</td>
+  <td>decidirEmpate</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.2.1 Jaque Perpetuo</td>
   <td>void</td>
-  <td>--</td>
+  <td>estarEnJaquePerpetuo</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.2.2 Repetición de jugadas-</td>
   <td>void</td>
-  <td>--</td>
+  <td>hacerEmpatePorRepeticion</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.2.3 Ahogo del rey</td>
   <td>void</td>
-  <td>--</td>
+  <td>ahogarAlRey</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.2.4 Piezas Insuficientes (Rey vs Rey)</td>
   <td>void</td>
-  <td>--</td>
+  <td>terminarPorPiezasInsuficientes</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.2.4.1 Determinar el número de piezas que quedan en el juego</td>
   <td>void</td>
-  <td>--</td>
+  <td>determinarNumeroDePiezas</td>
   <td>---</td>
 </tr>
 
