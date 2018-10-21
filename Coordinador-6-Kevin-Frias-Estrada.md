@@ -5,7 +5,7 @@ Adelante :)
 * Montes Guerrero Daniel
 
 ## Módulo a trabajar: 
-** tablero**
+Tablero
 
 ## Nombramiento de funciones: 
 
