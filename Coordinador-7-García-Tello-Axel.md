@@ -100,8 +100,7 @@ Si “verificarMovimiento“ es igual a [2]{
 
 pero si “verificarMovimiento” es igual a [3]{
 
-funcion “comerAlfil”(“color”, dato del apuntador “ubicacionHorizontal”, dato del apuntador “ubicacionVertical”, %%Los 
-datos de todas las piezas (ubicación horizontal, ubicación vertical, color)%%)
+            funcion “comerAlfil”(“color”, dato del apuntador “ubicacionHorizontal”, dato del apuntador “ubicacionVertical”, %%Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)%%)
 
             funcion “ImprimirTabl”()
 
@@ -117,13 +116,13 @@ retornar 0;
 
 ## comerAlfil
 
-Nada “comerAlfil” ( texto “color” [b,n], entero “ubicación horizontal” [1-8], entero “ubicación vertical” [1-8], apuntador entero “horizontalpion1” [1-8], apuntador entero “verticalpion1” [1-8] texto “colorpion1” [b,n], ... //Hacer esto con todas las piezas del tablero){
+Nada “comerAlfil” ( texto “color” [b,n], entero “ubicacionHorizontal” [1-8], entero “ubicacionVertical” [1-8], apuntador entero “peonHorizontal1” [1-8], apuntador entero “peonVertical1” [1-8] texto “peonColor1” [b,n], ... //Hacer esto con todas las piezas del tablero){
 
-Si “color”==”colorpion1” && “ubicación horizontal”==dato del apuntador “horizontalpion1” && “ubicación vertical”==dato del apuntador “verticalpion1” entonces {
+Si “color”!=”peonColor1” && “ubicacionHorizontal”==dato del apuntador “peonHorizontal1” && “ubicacionVertical”==dato del apuntador “peonVertical1” entonces {
 
-Dato del apuntador “horizontalpion1” = 0
+Dato del apuntador “peonHorizontal1” = 0
 
-Dato del apuntador “verticalpion1” = 0
+Dato del apuntador “peonVertical1” = 0
 
 }
 
