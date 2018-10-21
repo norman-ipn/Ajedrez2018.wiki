@@ -13,7 +13,7 @@ Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆
 | :-------------------------: | :------------------------: |:---------:   | :-----------: |
 | `Jaque Mate`                | validarJaqueMate           |Posición de todas las piezas|     int       |
 | `Rendirse`                  | cederElJuego               | Para activar esta función se necesita recibir un comando por parte del usuario   |     int       |
-| `Reiniciar`                 | reiniciar                  |Posición de todas las piezas|     int       |
+| `Reiniciar`                 | reiniciar                  |Para activar esta función se necesita recibir un comando por parte del usuario|     int       |
 | `Movimientos limite`        | validarLimiteDeMovimientos | Numero de movimientos en los que no ha habido ninguna captura o movimiento de un peón y tipo de piezas que quedan por equipo.             |     int       |
 | `Tablas por ahogado`        | validarTablasPorAhogado    |Posición de las todas las piezas|     int       |
 | `Insuficiencia de material` | validarPiezasSuficientes   | Cantidad y tipo de piezas que quedan por equipo             |     int       |
