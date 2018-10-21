@@ -33,10 +33,39 @@ Integrantes:
 #### 9.2.4.1 Determinar el número de piezas que quedan en el juego
 
 
-| Tipo de retorno | Nombre de la función       | Parámetros    
+<html>
+<h1>Funciones</h1> 
 <table>
-  <tr>
-   <td>int</td>
-   <td>estarEnJaque</td>
-  </tr>
+<tr>
+  <td><strong>Funcion</strong></td>
+  <td><strong>Nombre de la funcion</strong></td>
+  <td><strong>tipo de retorno</strong></td>
+</tr>
+<tr>
+  <td>---</td>
+  <td>--</td>
+  <td>void</td>
+</tr>
+<tr>
+  <td>---</td>
+  <td>--</td>
+  <td>void</td>
+</tr> 
+<tr>
+  <td>---</td>
+  <td>--</td>
+  <td>void</td>
+</tr>
+<tr>
+  <td>---</td>
+  <td>--</td>
+  <td>void</td>
+</tr>
+<tr>
+  <td>---</td>
+  <td>--</td>
+  <td>void</td>
+</tr>
 </table>
+</html>
+
