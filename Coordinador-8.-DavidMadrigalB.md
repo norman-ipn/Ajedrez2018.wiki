@@ -42,8 +42,8 @@ int* filaInicialPeon,
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
 int columnaDestinoPeon,  
-int filaInicialRey,  
-int columnaInicialRey  
+int filaInicialReyEnemigo,  
+int columnaInicialReyEnemigo  
 ){} 
 
 int **comerPeon**(  
@@ -52,8 +52,8 @@ int* columnaInicialPeon,
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
 int colorPeon,  
-int filaInicialRey,  
-int columnaInicialRey  
+int filaInicialReyEnemigo,  
+int columnaInicialReyEnemigo  
 ){} 
 
 int **moverInicialmentePeon**(  
@@ -74,16 +74,16 @@ char colorPeon
 int **coronar**(  
 int colorPeon,  
 int piezaACambiar,  
-int filaInicialRey,  
-int columnaInicialRey  
+int filaInicialReyEnemigo,  
+int columnaInicialReyEnemigo  
 ){}
 
 int **hacerJaquePeon**( 
 int filaInicialPeon,  
 int columnaInicialPeon,  
 char colorTorre,  
-int filaInicialRey,  
-int columnaInicialRey  
+int filaInicialReyEnemigo,  
+int columnaInicialReyEnemigo  
 ){}
 
 int **moverTorre**(  
@@ -98,9 +98,9 @@ int* filaInicialTorre,
 int* columnaInicialTorre,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-int colorTorre,  
-int filaInicialRey,  
-int columnaInicialRey  
+char colorTorre,  
+int filaInicialReyEnemigo,  
+int columnaInicialReyEnemigo  
 ){}
 
 int **validarMovimientoTorre**(  
@@ -115,8 +115,8 @@ int **hacerJaqueTorre**(
 int filaInicialTorre,  
 int columnaInicialTorre,  
 char colorTorre,  
-int filaInicialRey,  
-int columnaInicialRey  
+int filaInicialReyEnemigo,  
+int columnaInicialReyEnemigo  
 ){}
 
 int **moverCaballo**(  
@@ -124,8 +124,8 @@ int* filaInicialCaballo,
 int* columnaInicialCaballo,  
 int filaDestinoCaballo,  
 int columnaDestinoCaballo,  
-int filaInicialRey,  
-int columnaInicialRey  
+int filaInicialReyEnemigo,  
+int columnaInicialReyEnemigo  
 ){}
 
 int **comerCaballo**(  
@@ -133,9 +133,9 @@ int* filaInicialCaballo,
 int* columnaInicialCaballo,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-int colorCaballo,  
-int filaInicialRey,  
-int columnaInicialRey  
+char colorCaballo,  
+int filaInicialReyEnemigo,  
+int columnaInicialReyEnemigo  
 ){}
 
 int **validarMovimientoCaballo**(  
@@ -150,6 +150,6 @@ int **hacerJaqueCaballo**(
 int filaInicialCaballo,  
 int columnaInicialCaballo,  
 char colorCaballo,  
-int filaInicialRey,  
-int columnaInicialRey  
+int filaInicialReyEnemigo,  
+int columnaInicialReyEnemigo  
 ){}
