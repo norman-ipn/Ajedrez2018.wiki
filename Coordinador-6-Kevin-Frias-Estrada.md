@@ -25,7 +25,13 @@ imprimirTablero(   ){
 
 ### Variables 
 
-- int contadorMovimiento = 0; 
+- int contadorMovimientoReyBlancoE1 = 0; 
+- int contadorMovimientoReyNegroD8 = 0; 
+- int contadorMovimientoTorreBlanco1A1 = 0; 
+- int contadorMovimientoTorreBlanco2H1 = 0; 
+- int contadorMovimientoTorreNegro1H8 = 0; 
+- int contadorMovimientoTorreNegro2A8 = 0; 
+
 
 ## Nombramiento e Inicialización de Piezas: 
 
