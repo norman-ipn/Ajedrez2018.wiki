@@ -34,4 +34,4 @@ Integrantes:
 
 
 | Tipo de retorno | Nombre de la función       | Parámetros    |
-
+| void | estarEnJaque | todos los punteros de las variables de las piezas de ajedez |
