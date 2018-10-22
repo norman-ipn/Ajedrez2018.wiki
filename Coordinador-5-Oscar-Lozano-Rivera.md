@@ -45,37 +45,37 @@ Integrantes:
 </tr>
 <tr>
   <td>8.1 Establecer Turnos</td>
-  <td>void</td>
+  <td>int</td>
   <td>establecerTurno</td>
   <td>---</td>
 </tr>
 <tr>
   <td>8.1.1 El jugador con las piezas blancas inicia el juego</td>
-  <td>void</td>
+  <td>int</td>
   <td>iniciarJuegoConBlancas</td>
   <td>---</td>
 </tr>
 <tr>
   <td>8.1.2 Como saber si el jugador ya movió</td>
-  <td>void</td>
+  <td>int</td>
   <td>saberCuandoYaMovio</td>
   <td>---</td>
 </tr>
 <tr>
   <td>8.2 Limitar un movimiento por turno</td>
-  <td>void</td>
+  <td>int</td>
   <td>limitarMovimiento</td>
   <td>---</td>
 </tr>
 <tr>
   <td>8.2.1 Cambio de jugador al mover</td>
-  <td>void</td>
+  <td>int</td>
   <td>cambiarJugador</td>
   <td>---</td>
 </tr>
 <tr>
   <td>8.2.1.1 Como saber si el jugador ya movió</td>
-  <td>void</td>
+  <td>int</td>
   <td>saberCuandoYaMovio</td>
   <td>---</td>
 </tr>
@@ -96,73 +96,73 @@ Integrantes:
 </tr>
 <tr>
   <td>9.1 Jaque Mate</td>
-  <td>void</td>
+  <td>int</td>
   <td>decidirJaque</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.1.1 Saber si puede salir del Jaque o no</td>
-  <td>void</td>
+  <td>int</td>
   <td>salirDelJaque</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.1.1.1 Saber si puede capturar a la pieza que lo puso en jaque</td>
-  <td>void</td>
+  <td>int</td>
   <td>capturarPiezaQueHizoJaque</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.1.2 Saber si está en Jaque</td>
-  <td>void</td>
+  <td>int</td>
   <td>verificarJaque</td>
   <td>Int *(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.1.3 Si el rival se quiere rendir antes de que acabe o se tenga un jaque</td>
-  <td>void</td>
+  <td>int</td>
   <td>salirPorRendicion</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.1.3.1 Como decidir que quiero rendirme</td>
-  <td>void</td>
+  <td>int</td>
   <td>decidirRendicion</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.2 Tablas</td>
-  <td>void</td>
+  <td>int</td>
   <td>decidirEmpate</td>
   <td>int*(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.2.1 Jaque Perpetuo</td>
-  <td>void</td>
+  <td>int</td>
   <td>estarEnJaquePerpetuo</td>
   <td>int *(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.2.2 Repetición de jugadas-</td>
-  <td>void</td>
+  <td>int</td>
   <td>hacerEmpatePorRepeticion</td>
   <td>---</td>
 </tr>
 <tr>
   <td>9.2.3 Ahogo del rey</td>
-  <td>void</td>
+  <td>int</td>
   <td>ahogarAlRey</td>
   <td>int *(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.2.4 Piezas Insuficientes (Rey vs Rey)</td>
-  <td>void</td>
+  <td>int</td>
   <td>terminarPorPiezasInsuficientes</td>
   <td>int *(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.2.4.1 Determinar el número de piezas que quedan en el juego</td>
-  <td>void</td>
+  <td>int</td>
   <td>determinarNumeroDePiezas</td>
   <td>int *(NombreVariable)</td>
 </tr>
