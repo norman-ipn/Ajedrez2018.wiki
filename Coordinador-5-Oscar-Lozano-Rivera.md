@@ -47,37 +47,37 @@ Integrantes:
   <td>8.1 Establecer Turnos</td>
   <td>int</td>
   <td>establecerTurno</td>
-  <td>---</td>
+  <td>int (funcion que valide si el moviento es conrrecto)</td>
 </tr>
 <tr>
   <td>8.1.1 El jugador con las piezas blancas inicia el juego</td>
   <td>int</td>
   <td>iniciarJuegoConBlancas</td>
-  <td>---</td>
+  <td>Sin parametos</td>
 </tr>
 <tr>
   <td>8.1.2 Como saber si el jugador ya movió</td>
   <td>int</td>
   <td>saberCuandoYaMovio</td>
-  <td>---</td>
+  <td>int (funcion que valide si el moviento es conrrecto)</td>
 </tr>
 <tr>
   <td>8.2 Limitar un movimiento por turno</td>
   <td>int</td>
   <td>limitarMovimiento</td>
-  <td>---</td>
+  <td>sin parametros</td>
 </tr>
 <tr>
   <td>8.2.1 Cambio de jugador al mover</td>
   <td>int</td>
   <td>cambiarJugador</td>
-  <td>---</td>
+  <td>sin parametros</td>
 </tr>
 <tr>
   <td>8.2.1.1 Como saber si el jugador ya movió</td>
   <td>int</td>
   <td>saberCuandoYaMovio</td>
-  <td>---</td>
+  <td>sin parametros</td>
 </tr>
 </table>
 </html>
