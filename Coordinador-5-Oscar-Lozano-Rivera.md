@@ -47,7 +47,7 @@ Integrantes:
   <td>8.1 Establecer Turnos</td>
   <td>int</td>
   <td>establecerTurno</td>
-  <td>---</td>
+  <td>void</td>
 </tr>
 <tr>
   <td>8.1.1 El jugador con las piezas blancas inicia el juego</td>
