@@ -116,7 +116,7 @@ Integrantes:
   <td>9.1.2 Saber si está en Jaque</td>
   <td>int</td>
   <td>verificarJaque</td>
-  <td>int</td>
+  <td>Apuntador a entero de todas las variables a de las piezas de ajedrez</td>
 </tr>
 <tr>
   <td>9.1.3 Si el rival se quiere rendir antes de que acabe o se tenga un jaque</td>
