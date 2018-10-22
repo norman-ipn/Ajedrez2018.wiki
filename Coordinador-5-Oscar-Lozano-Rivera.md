@@ -122,13 +122,13 @@ Integrantes:
   <td>9.1.3 Si el rival se quiere rendir antes de que acabe o se tenga un jaque</td>
   <td>int</td>
   <td>salirPorRendicion</td>
-  <td>---</td>
+  <td>int</td>
 </tr>
 <tr>
   <td>9.1.3.1 Como decidir que quiero rendirme</td>
   <td>int</td>
   <td>decidirRendicion</td>
-  <td>---</td>
+  <td>char rendición</td>
 </tr>
 <tr>
   <td>9.2 Tablas</td>
