@@ -47,7 +47,7 @@ Integrantes:
   <td>8.1 Establecer Turnos</td>
   <td>int</td>
   <td>establecerTurno</td>
-  <td>int (funcion que valide si el moviento es conrrecto)</td>
+  <td>int (funcion que valide si el moviento es correcto)</td>
 </tr>
 <tr>
   <td>8.1.1 El jugador con las piezas blancas inicia el juego</td>
@@ -59,7 +59,7 @@ Integrantes:
   <td>8.1.2 Como saber si el jugador ya movió</td>
   <td>int</td>
   <td>saberCuandoYaMovio</td>
-  <td>int (funcion que valide si el moviento es conrrecto)</td>
+  <td>int (funcion que valide si el moviento es correcto)</td>
 </tr>
 <tr>
   <td>8.2 Limitar un movimiento por turno</td>
