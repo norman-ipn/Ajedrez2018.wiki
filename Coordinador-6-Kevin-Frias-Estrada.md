@@ -21,8 +21,7 @@ imprimirTablero(   ){
 
 {
 
-
-###  Estructura de las funciones
+###Estructura de las funciones
 
 | Nombre de las funciones     |  Parámetros                 |Tipo de retorno|
 | :-------------------------: | :------------------------:  | :-----------: |
