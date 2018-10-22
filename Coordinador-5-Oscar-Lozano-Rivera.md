@@ -146,7 +146,7 @@ Integrantes:
   <td>9.2.2 Repetición de jugadas-</td>
   <td>int</td>
   <td>hacerEmpatePorRepeticion</td>
-  <td>---</td>
+  <td>Apuntador a entero de la posición de las piezas que se movieron</td>
 </tr>
 <tr>
   <td>9.2.3 Ahogo del rey</td>
