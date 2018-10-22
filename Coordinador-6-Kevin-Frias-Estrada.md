@@ -22,7 +22,6 @@ imprimirTablero(   ){
 {
 
 (MUY posible adiccion de nuevas funciones )
-
 ###Estructura de las funciones
 
 | Nombre de las funciones     |  Parámetros                 |Tipo de retorno|
