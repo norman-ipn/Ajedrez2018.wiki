@@ -116,13 +116,13 @@ Integrantes:
   <td>9.1.2 Saber si está en Jaque</td>
   <td>int</td>
   <td>verificarJaque</td>
-  <td>Int *(NombreVariable)</td>
+  <td>Apuntador a entero de todas las variables de las piezas de ajedrez</td>
 </tr>
 <tr>
   <td>9.1.3 Si el rival se quiere rendir antes de que acabe o se tenga un jaque</td>
   <td>int</td>
   <td>salirPorRendicion</td>
-  <td>int</td>
+  <td>char</td>
 </tr>
 <tr>
   <td>9.1.3.1 Como decidir que quiero rendirme</td>
@@ -134,13 +134,13 @@ Integrantes:
   <td>9.2 Tablas</td>
   <td>int</td>
   <td>decidirEmpate</td>
-  <td>int*(NombreVariable)</td>
+  <td>Apuntador a entero de todas las variables de las piezas de ajedrez</td>
 </tr>
 <tr>
   <td>9.2.1 Jaque Perpetuo</td>
   <td>int</td>
   <td>estarEnJaquePerpetuo</td>
-  <td>int *(NombreVariable)</td>
+  <td>Apuntador a entero de todas las variables de las piezas de ajedrez</td>
 </tr>
 <tr>
   <td>9.2.2 Repetición de jugadas-</td>
@@ -152,19 +152,19 @@ Integrantes:
   <td>9.2.3 Ahogo del rey</td>
   <td>int</td>
   <td>ahogarAlRey</td>
-  <td>int *(NombreVariable)</td>
+  <td>Apuntador a entero de todas las variables de las piezas de ajedrez</td>
 </tr>
 <tr>
   <td>9.2.4 Piezas Insuficientes (Rey vs Rey)</td>
   <td>int</td>
   <td>terminarPorPiezasInsuficientes</td>
-  <td>int *(NombreVariable)</td>
+  <td>Apuntador a entero de todas las variables de las piezas de ajedrez</td>
 </tr>
 <tr>
   <td>9.2.4.1 Determinar el número de piezas que quedan en el juego</td>
   <td>int</td>
   <td>determinarNumeroDePiezas</td>
-  <td>int *(NombreVariable)</td>
+  <td>Apuntador a entero de todas las variables de las piezas de ajedrez</td>
 </tr>
 
 </table>
