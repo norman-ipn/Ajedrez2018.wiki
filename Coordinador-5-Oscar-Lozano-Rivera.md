@@ -134,7 +134,7 @@ Integrantes:
   <td>9.2 Tablas</td>
   <td>void</td>
   <td>decidirEmpate</td>
-  <td>char *(NombreVariable)</td>
+  <td>int*(NombreVariable)</td>
 </tr>
 <tr>
   <td>9.2.1 Jaque Perpetuo</td>
