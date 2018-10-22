@@ -7,6 +7,7 @@ Anotense quien quiera trabajar conmigo.
 * Martínez Méndez Eduardo Isai
 
 Lista de nombre de funciones:
+
 Delimitar piezas:
 
 
@@ -37,7 +38,8 @@ delimitarNoMoverSiJaqueARey
 delimitarTablero
   delimitarTableroCasillaFuera
 
-Coronacion
+Coronacion:
+
 coronacionPeon
   coronacionPeonReglasNuevas
     coronacionPeonReglasNuevasCaballo
