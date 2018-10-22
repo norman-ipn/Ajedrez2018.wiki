@@ -22,6 +22,12 @@ imprimirTablero(   ){
 {
 
 (MUY posible adiccion de nuevas funciones )
+###Estructura de las funciones
+
+| Nombre de las funciones     |  Parámetros                 |Tipo de retorno|
+| :-------------------------: | :------------------------:  | :-----------: |
+| `Recibircoordenas`          | int, la casilla de la pieza que quiere mover y la pieza y a donde la va a mover |     int      |
+| `Imprimir tablero` | int de confirmacion de que el movimiento es correcto por parte del equipo de movimeinto | void () solo impresion de el tablero |
 
 ### Variables Para iniciar un contador
 
@@ -101,13 +107,6 @@ imprimirTablero(   ){
 | int torreNegroExtra7 = 0; | int caballoNegroExtra7 = 0; | int alfilNegroExtra7 = 0; | int reinaNegroExtra7 = 0; | 
 | int torreNegroExtra8 = 0; | int caballoNegroExtra8 = 0; | int alfilNegroExtra8 = 0; | int reinaNegroExtra8 = 0; | 
 
-MUY posible adiccion de nuevas funciones )
-###Estructura de las funciones
-
-| Nombre de las funciones     |  Parámetros                 |Tipo de retorno|
-| :-------------------------: | :------------------------:  | :-----------: |
-| `Recibircoordenas`          | int, la casilla de la pieza que quiere mover y la pieza y a donde la va a mover |     int      |
-| `Imprimir tablero` | int de confirmacion de que el movimiento es correcto por parte del equipo de movimeinto | void () solo impresion de el tablero |
 
 
 
