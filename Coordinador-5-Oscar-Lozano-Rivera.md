@@ -98,19 +98,19 @@ Integrantes:
   <td>9.1 Jaque Mate</td>
   <td>int</td>
   <td>decidirJaque</td>
-  <td>---</td>
+  <td>Apuntador a entero de todas las variables de las piezas de ajedrez</td>
 </tr>
 <tr>
   <td>9.1.1 Saber si puede salir del Jaque o no</td>
   <td>int</td>
   <td>salirDelJaque</td>
-  <td>---</td>
+  <td>Apuntador a entero de todas las variables de las piezas de ajedrez</td>
 </tr>
 <tr>
   <td>9.1.1.1 Saber si puede capturar a la pieza que lo puso en jaque</td>
   <td>int</td>
   <td>capturarPiezaQueHizoJaque</td>
-  <td>---</td>
+  <td>Apuntador a entero de todas las variables de las piezas de ajedrez</td>
 </tr>
 <tr>
   <td>9.1.2 Saber si está en Jaque</td>
