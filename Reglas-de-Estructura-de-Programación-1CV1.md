@@ -4,7 +4,7 @@
 - Los acentos serán ignorados
 - La ñ pasa a ser n
 
-Por ejemplo: **moverPeon**, mientras que **mOVERpEON** estaría mal
+Por ejemplo: **moverPeon**, mientras que **mOVERpEON** estaría mal.
 
 # Funciones
 La función se va a escribir de acuerdo a los siguiente: "verbo en infinitivo + Objeto a manipular".
