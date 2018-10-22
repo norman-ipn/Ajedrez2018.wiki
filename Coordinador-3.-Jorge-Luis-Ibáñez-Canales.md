@@ -18,13 +18,13 @@
 # Nombramiento de funciones (10):
 | Nombre                      | Nombre de la función       |  Parámetros  |Tipo de retorno|
 | :-------------------------: | :------------------------: |:---------:   | :-----------: |
-| Número de piezas blancas  | contarBlancas              |     void         |  int         |
-| Número de piezas negras   | contarNegras               |         void     |     int       |
+| Número de piezas blancas  | contarBlancas              |              |           |
+| Número de piezas negras   | contarNegras               |              |            |
 
 # Nombramiento de funciones (11):
 | Nombre                      | Nombre de la función       |  Parámetros  |Tipo de retorno|
 | :-------------------------: | :------------------------: |:---------:   | :-----------: |
-| Imprimir el Tablero       | imprimirTablero            |       void       |      int     |
-| Posicionar las piezas | posicionPiezas  |      void    |        int      |  
-| Guardar posición de pieza | guardarPosición            | Pieza (aún no se discute con qué tipo de dato se manejarán)          |       int     |
+| Imprimir el Tablero       | imprimirTablero            |              |      "int"     |
+| Posicionar las piezas | posicionPiezas  |          |              |  
+| Guardar posición de pieza | guardarPosición            | Pieza (aún no se discute con qué tipo de dato se manejarán)          |            |
 
