@@ -9,6 +9,8 @@ Integrantes:
 
 -Cruz Ramírez Manuel Esaú
 
+-Ramírez Garrido Ángel Alejandro
+
 
 # Módulos
 ## _8.   Delimitar un movimiento por jugador_
