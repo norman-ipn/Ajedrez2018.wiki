@@ -14,7 +14,7 @@ Las funciones que están delimitadas en el archivo [AlgoritmiaAjedrez.odt](https
 - Entrada de comandos (**Yosafat**)
 - Indicar de quién es turno (**Johan**)
 - Mover la pieza indicada (**Jesús**)
-- Mostrar el tiempo restante (**Sin Asignar**)
+- Mostrar el tiempo restante (**Johan**)
 
 **Sujetas a cambios y adiciones**
 ## Estructura de las Funciones
