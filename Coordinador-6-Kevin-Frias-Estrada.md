@@ -43,7 +43,8 @@ imprimirTablero(   ){
 
 
 ### Piezas iniciales Blancas
-- int torreBlanco1A1 = 0;
+- int torreBlanco1Columna = 0;
+- int torreBlanco1Fila = 0;
 - int caballoBlanco1B1 = 0;
 - int alfilBlanco1C1 = 0;
 - int reinaBlancoD1 = 0;
