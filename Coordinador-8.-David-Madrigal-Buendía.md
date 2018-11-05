@@ -33,6 +33,34 @@ Funciones Caballo:
 * comerCaballo();
 * hacerJaqueCaballo();
 
+# Repartición de Funciones.
+<table>
+<tr>
+<th> Integrantes </th>
+<th> Nombre de las funciones </th>
+</tr>
+<tr>
+<td rowspan="5" width="20" height="auto" align="center"> Luis   Madrigal   Hiram </td>
+<td> moverPeon </td>
+</tr>
+<tr><td> moverInicialmentePeon </td></tr>
+<tr><td> comerPeon </td></tr>
+<tr><td> hacerJaquePeon </td></tr>
+<tr><td> coronar </td></tr>
+<tr>
+<td rowspan="3" width="20" height="auto" align="center"> Rubén   Diana </td>
+<td> moverTorre </td>
+</tr>
+<tr><td> comerTorre </td></tr>
+<tr><td> hacerJaqueTorre </td></tr>
+<tr>
+<td rowspan="3" width="20" height="auto" align="center"> Leal   Alejandro </td>
+<td> moverCaballo </td>
+</tr>
+<tr><td> comerCaballo </td></tr>
+<tr><td> hacerJaqueCaballo </td></tr>
+</table>
+
 # Funciones Definidas.
 
 ## En tabla:
