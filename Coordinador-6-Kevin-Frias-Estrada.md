@@ -59,22 +59,22 @@ imprimirTablero(   ){
 - int caballoBlanco2Fila = 0;
 - int alfilBlanco2Columna = 0;
 - int alfilBlanco2Fila = 0;
-- int peonBlacno1Columna = 0;
-- int peonBlacno1Fila = 0;
-- int peonBlacno2Columna = 0;
-- int peonBlacno2Fila = 0;
-- int peonBlacno3Columna = 0;
-- int peonBlacno3Fila = 0;
-- int peonBlacno4Columna = 0;
-- int peonBlacno4Fila = 0;
-- int peonBlacno5Columna = 0;
-- int peonBlacno5Fila = 0;
-- int peonBlacno16Columna = 0;
-- int peonBlacno6Fila = 0;
-- int peonBlacno7Columna = 0;
-- int peonBlacno7Fila = 0;
-- int peonBlacno8Columna = 0;
-- int peonBlacno8Fila = 0;
+- int peonBlanco1Columna = 0;
+- int peonBlanco1Fila = 0;
+- int peonBlanco2Columna = 0;
+- int peonBlanco2Fila = 0;
+- int peonBlanco3Columna = 0;
+- int peonBlanco3Fila = 0;
+- int peonBlanco4Columna = 0;
+- int peonBlanco4Fila = 0;
+- int peonBlanco5Columna = 0;
+- int peonBlanco5Fila = 0;
+- int peonBlanco16Columna = 0;
+- int peonBlanco6Fila = 0;
+- int peonBlanco7Columna = 0;
+- int peonBlanco7Fila = 0;
+- int peonBlanco8Columna = 0;
+- int peonBlanco8Fila = 0;
 
 ### Piezas Extra Blancas
 
@@ -92,22 +92,38 @@ imprimirTablero(   ){
 
 
 ### Piezas Iniciales Negras
-- int torreNegro1H8 = 0;
-- int caballoNegro1G8 = 0;
-- int alfilNegro1F8 = 0;
-- int reinaNegroE8 = 0;
-- int reyNegroD8 = 0;
-- int torreNegro2A8 = 0;
-- int caballoNegro2B8 = 0;
-- int alfilNegro2C8 = 0;
-- int peonNegro1H7 = 0;
-- int peonNegro2G7 = 0;
-- int peonNegro3F7 = 0;
-- int peonNegro4E7 = 0;
-- int peonNegro5D7 = 0;
-- int peonNegro6C7 = 0;
-- int peonNegro7B7 = 0;
-- int peonNegro8A7 = 0;
+- int torreNegro1Columna = 0;
+- int torreNegro1Fila = 0;
+- int caballoNegro1Columna = 0;
+- int caballoNegro1Fila = 0;
+- int alfilNegro1Columna = 0;
+- int alfilNegro1Fila = 0;
+- int reinaNegroColumna = 0;
+- int reinaNegroFila = 0;
+- int reyNegroColumna = 0;
+- int reyNegroFila = 0;
+- int torreNegro2Columna = 0;
+- int torreNegro2Fila = 0;
+- int caballoNegro2Columna = 0;
+- int caballoNegro2Fila = 0;
+- int alfilNegro2Columna = 0;
+- int alfilNegro2Fila = 0;
+- int peonNegro1Columna = 0;
+- int peonNegro1Fila = 0;
+- int peonNegro2Columna = 0;
+- int peonNegro2Fila = 0;
+- int peonNegro3Columna = 0;
+- int peonNegro3Fila = 0;
+- int peonNegro4Columna = 0;
+- int peonNegro4Fila = 0;
+- int peonNegro5Columna = 0;
+- int peonNegro5Fila = 0;
+- int peonNegro16Columna = 0;
+- int peonNegro6Fila = 0;
+- int peonNegro7Columna = 0;
+- int peonNegro7Fila = 0;
+- int peonNegro8Columna = 0;
+- int peonNegro8Fila = 0;
 
 ### Piezas Extra Negras
 
