@@ -80,14 +80,22 @@ imprimirTablero(   ){
 
 | Torres                    | Caballos                     | Alfiles                     |Reinas                     |
 | :------------------------:| :-------------------------:  | :------------------------: |  :-----------------------: |
-| int torreBlancoExtra1 = 0;| int caballoBlancoExtra1 = 0; | int alfilBlancoExtra1 = 0; | int reinaBlancoExtra1 = 0; |
-| int torreBlancoExtra2 = 0;| int caballoBlancoExtra2 = 0; | int alfilBlancoExtra2 = 0; | int reinaBlancoExtra2 = 0; | 
-| int torreBlancoExtra3 = 0;| int caballoBlancoExtra3 = 0; | int alfilBlancoExtra3 = 0; | int reinaBlancoExtra3 = 0; | 
-| int torreBlancoExtra4 = 0;| int caballoBlancoExtra4 = 0; | int alfilBlancoExtra4 = 0; | int reinaBlancoExtra4 = 0; | 
-| int torreBlancoExtra5 = 0;| int caballoBlancoExtra5 = 0; | int alfilBlancoExtra5 = 0; | int reinaBlancoExtra5 = 0; | 
-| int torreBlancoExtra6 = 0;| int caballoBlancoExtra6 = 0; | int alfilBlancoExtra6 = 0; | int reinaBlancoExtra6 = 0; | 
-| int torreBlancoExtra7 = 0;| int caballoBlancoExtra7 = 0; | int alfilBlancoExtra7 = 0; | int reinaBlancoExtra7 = 0; | 
-| int torreBlancoExtra8 = 0;| int caballoBlancoExtra8 = 0; | int alfilBlancoExtra8 = 0; | int reinaBlancoExtra8 = 0; |
+| int torreBlancoExtra1Columna = 0;| int caballoBlancoExtra1Columna = 0; | int alfilBlancoExtra1Columna = 0; | int reinaBlancoExtra1Columna = 0; |
+| int torreBlancoExtra1Fila = 0;| int caballoBlancoExtra1Fila = 0; | int alfilBlancoExtra1Fila = 0; | int reinaBlancoExtra1Fila = 0; |
+| int torreBlancoExtra2Columna = 0;| int caballoBlancoExtra2Columna = 0; | int alfilBlancoExtra2Columna = 0; | int reinaBlancoExtra2Columna = 0; |
+| int torreBlancoExtra2Fila = 0;| int caballoBlancoExtra2Fila = 0; | int alfilBlancoExtra2Fila = 0; | int reinaBlancoExtra2Fila = 0; | 
+| int torreBlancoExtra3Columna = 0;| int caballoBlancoExtra3Columna = 0; | int alfilBlancoExtra3Columna = 0; | int reinaBlancoExtra3Columna = 0; |
+| int torreBlancoExtra3Fila = 0;| int caballoBlancoExtra3Fila = 0; | int alfilBlancoExtra3Fila = 0; | int reinaBlancoExtra3Fila = 0; | 
+| int torreBlancoExtra4Columna = 0;| int caballoBlancoExtra4Columna = 0; | int alfilBlancoExtra4Columna = 0; | int reinaBlancoExtra4Columna = 0; |
+| int torreBlancoExtra4Fila = 0;| int caballoBlancoExtra4Fila = 0; | int alfilBlancoExtra4Fila = 0; | int reinaBlancoExtra4Fila = 0; | 
+| int torreBlancoExtra5Columna = 0;| int caballoBlancoExtra5Columna = 0; | int alfilBlancoExtra5Columna = 0; | int reinaBlancoExtra5Columna = 0; |
+| int torreBlancoExtra5Fila = 0;| int caballoBlancoExtra5ColumnaFila = 0; | int alfilBlancoExtra5ColumnaFila = 0; | int reinaBlancoExtra5ColumnaFila = 0; | 
+| int torreBlancoExtra6Columna = 0;| int caballoBlancoExtra6Columna = 0; | int alfilBlancoExtra6Columna = 0; | int reinaBlancoExtra6Columna = 0; |
+| int torreBlancoExtra6Fila = 0;| int caballoBlancoExtra6Fila = 0; | int alfilBlancoExtra6Fila = 0; | int reinaBlancoExtra6Fila = 0; | 
+| int torreBlancoExtra7Columna = 0;| int caballoBlancoExtra7Columna = 0; | int alfilBlancoExtra7Columna = 0; | int reinaBlancoExtra7Columna = 0; |
+| int torreBlancoExtra7Fila = 0;| int caballoBlancoExtra7Fila = 0; | int alfilBlancoExtra7Fila = 0; | int reinaBlancoExtra7Fila = 0; | 
+| int torreBlancoExtra8Columna = 0;| int caballoBlancoExtra8Columna = 0; | int alfilBlancoExtra8Columna = 0; | int reinaBlancoExtra8Columna = 0; |
+| int torreBlancoExtra8Fila = 0;| int caballoBlancoExtra8Fila = 0; | int alfilBlancoExtra8Fila = 0; | int reinaBlancoExtra8Fila = 0; |
 
 
 
