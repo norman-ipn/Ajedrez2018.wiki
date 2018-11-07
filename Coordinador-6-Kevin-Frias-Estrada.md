@@ -45,22 +45,36 @@ imprimirTablero(   ){
 ### Piezas iniciales Blancas
 - int torreBlanco1Columna = 0;
 - int torreBlanco1Fila = 0;
-- int caballoBlanco1B1 = 0;
-- int alfilBlanco1C1 = 0;
-- int reinaBlancoD1 = 0;
-- int reyBlancoE1 = 0;
-- int torreBlanco2H1 = 0;
-- int caballoBlanco2G1 = 0;
-- int alfilBlanco2F1 = 0;
-- int peonBlacno1A2 = 0;
-- int peonBlacno2B2 = 0;
-- int peonBlacno3C2 = 0;
-- int peonBlacno4D2 = 0;
-- int peonBlacno5E2 = 0;
-- int peonBlacno6F2 = 0;
-- int peonBlacno7G2 = 0;
-- int peonBlacno8H2 = 0;
-
+- int caballoBlanco1Columna = 0;
+- int caballoBlanco1Fila = 0;
+- int alfilBlanco1Columna = 0;
+- int alfilBlanco1Fila = 0;
+- int reinaBlancoColumna = 0;
+- int reinaBlancoFila = 0;
+- int reyBlancoColumna = 0;
+- int reyBlancoFila = 0;
+- int torreBlanco2Columna = 0;
+- int torreBlanco2Fila = 0;
+- int caballoBlanco2Columna = 0;
+- int caballoBlanco2Fila = 0;
+- int alfilBlanco2Columna = 0;
+- int alfilBlanco2Fila = 0;
+- int peonBlacno1Columna = 0;
+- int peonBlacno1Fila = 0;
+- int peonBlacno2Columna = 0;
+- int peonBlacno2Fila = 0;
+- int peonBlacno3Columna = 0;
+- int peonBlacno3Fila = 0;
+- int peonBlacno4Columna = 0;
+- int peonBlacno4Fila = 0;
+- int peonBlacno5Columna = 0;
+- int peonBlacno5Fila = 0;
+- int peonBlacno16Columna = 0;
+- int peonBlacno6Fila = 0;
+- int peonBlacno7Columna = 0;
+- int peonBlacno7Fila = 0;
+- int peonBlacno8Columna = 0;
+- int peonBlacno8Fila = 0;
 
 ### Piezas Extra Blancas
 
