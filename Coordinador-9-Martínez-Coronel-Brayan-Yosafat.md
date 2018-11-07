@@ -50,3 +50,11 @@ Las funciones que están delimitadas en el archivo [AlgoritmiaAjedrez.odt](https
     mostrarTiempo() {
         
     }
+### Rendirse
+    rendirseJugador() {
+        
+    }
+### Reiniciar partida
+    reiniciarPartida() {
+        
+    }
