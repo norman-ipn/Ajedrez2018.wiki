@@ -4,9 +4,8 @@
 * Ramírez Espinosa Luis Armando
 
 ## Modulo a Trabajar:
-* Torre
-* Rey
-* Peon
+
+* Fichas: Rey, torre y peón
 5. Tiempo
 
 ## Lista de funciones:
@@ -22,8 +21,5 @@ La función recibirá únicamente un dato como parámetro, que será un apuntado
 
 ***
 
-### verificarDestinoDesocupado
-La función necesita parámetros "coordenadaMovimiento" y "filaMovimiento", ambos del tipo entero. Al ternminar la función, se retornará un dato "int".
-
-### verificarMovimientoTorre  /  verificarMovimientoRey  /  verificarMovimientoReina  /  verificarMovimientoAlfil  /  verificarMovimientoCaballo  /  verificarMovimientoPeon
+### verificarMovimientoTorre  /  verificarMovimientoRey  /  verificarMovimientoPeon
 Cada una de las funciones anteriores trabajarán con los mismos parámetros, y regresarán tipos de datos enteros. Estos parámetros son "coordenadaPieza", "filaPieza", "coordenadaMovimiento" y "filaMovimiento", todos del tipo entero.
