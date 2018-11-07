@@ -31,12 +31,12 @@ imprimirTablero(   ){
 
 ### Variables Para iniciar un contador
 
-- int contadorMovimientoReyBlancoE1 = 0; 
-- int contadorMovimientoReyNegroD8 = 0; 
-- int contadorMovimientoTorreBlanco1A1 = 0; 
-- int contadorMovimientoTorreBlanco2H1 = 0; 
-- int contadorMovimientoTorreNegro1H8 = 0; 
-- int contadorMovimientoTorreNegro2A8 = 0; 
+- int contadorMovimientoReyBlanco = 0; 
+- int contadorMovimientoReyNegro = 0; 
+- int contadorMovimientoTorreBlanco1 = 0; 
+- int contadorMovimientoTorreBlanco2 = 0; 
+- int contadorMovimientoTorreNegro1 = 0; 
+- int contadorMovimientoTorreNegro2 = 0; 
 
 
 ## Nombramiento e Inicialización de Piezas: 
@@ -137,15 +137,22 @@ imprimirTablero(   ){
 
 | Torres                    | Caballos                    | Alfiles                   |Reinas                     |
 | :------------------------:| :------------------------:  | :-----------------------: |  :----------------------: |
-| int torreNegroExtra1 = 0; | int caballoNegroExtra1 = 0; | int alfilNegroExtra1 = 0; | int reinaNegroExtra1 = 0; |
-| int torreNegroExtra2 = 0; | int caballoNegroExtra2 = 0; | int alfilNegroExtra2 = 0; | int reinaNegroExtra2 = 0; | 
-| int torreNegroExtra3 = 0; | int caballoNegroExtra3 = 0; | int alfilNegroExtra3 = 0; | int reinaNegroExtra3 = 0; | 
-| int torreNegroExtra4 = 0; | int caballoNegroExtra4 = 0; | int alfilNegroExtra4 = 0; | int reinaNegroExtra4 = 0; | 
-| int torreNegroExtra5 = 0; | int caballoNegroExtra5 = 0; | int alfilNegroExtra5 = 0; | int reinaNegroExtra5 = 0; | 
-| int torreNegroExtra6 = 0; | int caballoNegroExtra6 = 0; | int alfilNegroExtra6 = 0; | int reinaNegroExtra6 = 0; | 
-| int torreNegroExtra7 = 0; | int caballoNegroExtra7 = 0; | int alfilNegroExtra7 = 0; | int reinaNegroExtra7 = 0; | 
-| int torreNegroExtra8 = 0; | int caballoNegroExtra8 = 0; | int alfilNegroExtra8 = 0; | int reinaNegroExtra8 = 0; | 
-
+| int torreBlancoExtra1Columna = 0;| int caballoBlancoExtra1Columna = 0; | int alfilBlancoExtra1Columna = 0; | int reinaBlancoExtra1Columna = 0; |
+| int torreNegroExtra1Fila = 0;| int caballoNegroExtra1Fila = 0; | int alfilNegroExtra1Fila = 0; | int reinaNegroExtra1Fila = 0; |
+| int torreNegroExtra2Columna = 0;| int caballoNegroExtra2Columna = 0; | int alfilNegroExtra2Columna = 0; | int reinaNegroExtra2Columna = 0; |
+| int torreNegroExtra2Fila = 0;| int caballoNegroExtra2Fila = 0; | int alfilNegroExtra2Fila = 0; | int reinaNegroExtra2Fila = 0; | 
+| int torreNegroExtra3Columna = 0;| int caballoNegroExtra3Columna = 0; | int alfilNegroExtra3Columna = 0; | int reinaNegroExtra3Columna = 0; |
+| int torreNegroExtra3Fila = 0;| int caballoNegroExtra3Fila = 0; | int alfilNegroExtra3Fila = 0; | int reinaNegroExtra3Fila = 0; | 
+| int torreNegroExtra4Columna = 0;| int caballoNegroExtra4Columna = 0; | int alfilNegroExtra4Columna = 0; | int reinaNegroExtra4Columna = 0; |
+| int torreNegroExtra4Fila = 0;| int caballoNegroExtra4Fila = 0; | int alfilNegroExtra4Fila = 0; | int reinaNegroExtra4Fila = 0; | 
+| int torreNegroExtra5Columna = 0;| int caballoNegroExtra5Columna = 0; | int alfilNegroExtra5Columna = 0; | int reinaNegroExtra5Columna = 0; |
+| int torreNegroExtra5Fila = 0;| int caballoNegroExtra5ColumnaFila = 0; | int alfilNegroExtra5ColumnaFila = 0; | int reinaNegroExtra5ColumnaFila = 0; | 
+| int torreNegroExtra6Columna = 0;| int caballoNegroExtra6Columna = 0; | int alfilNegroExtra6Columna = 0; | int reinaNegroExtra6Columna = 0; |
+| int torreNegroExtra6Fila = 0;| int caballoNegroExtra6Fila = 0; | int alfilNegroExtra6Fila = 0; | int reinaNegroExtra6Fila = 0; | 
+| int torreNegroExtra7Columna = 0;| int caballoNegroExtra7Columna = 0; | int alfilNegroExtra7Columna = 0; | int reinaNegroExtra7Columna = 0; |
+| int torreNegroExtra7Fila = 0;| int caballoNegroExtra7Fila = 0; | int alfilNegroExtra7Fila = 0; | int reinaNegroExtra7Fila = 0; | 
+| int torreNegroExtra8Columna = 0;| int caballoNegroExtra8Columna = 0; | int alfilNegroExtra8Columna = 0; | int reinaNegroExtra8Columna = 0; |
+| int torreNegroExtra8Fila = 0;| int caballoNegroExtra8Fila = 0; | int alfilNegroExtra8Fila = 0; | int reinaNegroExtra8Fila = 0; |
 
 
 
