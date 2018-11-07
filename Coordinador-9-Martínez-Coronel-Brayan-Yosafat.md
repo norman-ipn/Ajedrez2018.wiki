@@ -28,6 +28,8 @@ Las funciones que están delimitadas en el archivo [AlgoritmiaAjedrez.odt](https
 | indicarTurno       | void    | char turno                                                                       |
 | moverPiezaIndicada | int     | int coordenadaPieza, int filaPieza, int coordenadaMovimiento, int filaMovimiento |
 | mostrarTiempo      | void    | int tiempo                                                                       |
+| rendirseJugador    | int     | char turno, char tipoComando                                                     |
+| reiniciarPartida    | int     | char tipoComando                                                     |
 
 ## Código de las Funciones
 ### Cambio de turno
