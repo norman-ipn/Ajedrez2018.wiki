@@ -74,7 +74,7 @@ Funciones Caballo:
 | hacerJaquePeon | int filaInicialPeon, int columnaInicialPeon, int colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
 | moverTorre | int* filaInicialTorre, int* columnaInicialTorre, int filaDestinoTorre, int columnaDestinoTorre | int |
 | comerTorre | int* filaInicialTorre, int* columnaInicialTorre, int filaPiezaAComer, int columnaPiezaAComer, int colorTorre, int filaReyEnemigo, int columnaReyEnemigo | int |
-| hacerJaqueTorre | int filaInicialTorre, int columnaInicialTorre, int colorTorre, int filaReyEnemigo, int columnaReyEnemigo | int |
+| hacerJaqueTorre | int filaInicialTorre, int columnaInicialTorre, int filaReyEnemigo, int columnaReyEnemigo | int |
 | moverCaballo | int* filaInicialCaballo, int* columnaInicialCaballo, int filaDestinoCaballo, int columnaDestinoCaballo, int colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
 | comerCaballo | int* filaInicialCaballo, int* columnaInicialCaballo, int filaPiezaAComer, int columnaPiezaAComer, int colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
 | hacerJaqueCaballo | int filaInicialCaballo, int columnaInicialCaballo, int colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
@@ -145,7 +145,6 @@ int columnaReyEnemigo
 int **hacerJaqueTorre**(  
 int filaInicialTorre,  
 int columnaInicialTorre,  
-int colorTorre,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
