@@ -30,7 +30,7 @@ Las funciones que están delimitadas en el archivo [AlgoritmiaAjedrez.odt](https
 | mostrarTiempo      | void    | int tiempo                                                                            |
 | rendirseJugador    | void    | char turno                                                                            |
 | reiniciarPartida   | void    |                                                                                       |
-
+| convertirColumnaANumero | int | char columna                                                                         |
 ## Código de las Funciones
 ### Cambio de turno
     cambiarTurno(){
