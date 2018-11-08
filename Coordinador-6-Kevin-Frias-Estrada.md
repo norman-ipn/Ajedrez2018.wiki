@@ -9,9 +9,12 @@ Tablero
 
 ## Nombramiento de funciones: 
 
-int recibirCoordenadas(   ){
-return 0;
-}
+* void imprimirTablero ();
+
+* int recibirCoordenadas(   );
+
+* int iniciar juego ();
+
 
 ### Imprimir tablero con la posición actual de las piezas 
 
@@ -164,7 +167,7 @@ imprimirTablero (int peonBlanco1Columna, int peonBlanco2Columna,
 - int peonBlanco4Fila = 0;
 - int peonBlanco5Columna = 0;
 - int peonBlanco5Fila = 0;
-- int peonBlanco16Columna = 0;
+- int peonBlanco6Columna = 0;
 - int peonBlanco6Fila = 0;
 - int peonBlanco7Columna = 0;
 - int peonBlanco7Fila = 0;
@@ -221,7 +224,7 @@ imprimirTablero (int peonBlanco1Columna, int peonBlanco2Columna,
 - int peonNegro4Fila = 0;
 - int peonNegro5Columna = 0;
 - int peonNegro5Fila = 0;
-- int peonNegro16Columna = 0;
+- int peonNegro6Columna = 0;
 - int peonNegro6Fila = 0;
 - int peonNegro7Columna = 0;
 - int peonNegro7Fila = 0;
