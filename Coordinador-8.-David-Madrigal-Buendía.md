@@ -72,7 +72,7 @@ Funciones Caballo:
 | moverInicialmentePeon | int* filaInicialPeon, int* columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon, int colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
 | coronar | int colorPeon, int* piezaACambiar, int filaReyEnemigo, int columnaReyEnemigo | int |
 | hacerJaquePeon | int filaInicialPeon, int columnaInicialPeon, int colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
-| moverTorre | int* filaInicialTorre, int* columnaInicialTorre, int filaDestinoTorre, int columnaDestinoTorre, int colorTorre, int filaReyEnemigo, int columnaReyEnemigo | int |
+| moverTorre | int* filaInicialTorre, int* columnaInicialTorre, int filaDestinoTorre, int columnaDestinoTorre | int |
 | comerTorre | int* filaInicialTorre, int* columnaInicialTorre, int filaPiezaAComer, int columnaPiezaAComer, int colorTorre, int filaReyEnemigo, int columnaReyEnemigo | int |
 | hacerJaqueTorre | int filaInicialTorre, int columnaInicialTorre, int colorTorre, int filaReyEnemigo, int columnaReyEnemigo | int |
 | moverCaballo | int* filaInicialCaballo, int* columnaInicialCaballo, int filaDestinoCaballo, int columnaDestinoCaballo, int colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
