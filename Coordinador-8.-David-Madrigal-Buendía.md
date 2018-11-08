@@ -130,9 +130,6 @@ int* filaInicialTorre,
 int* columnaInicialTorre,  
 int filaDestinoTorre,  
 int columnaDestinoTorre,  
-int colorTorre,    
-int filaReyEnemigo,  
-int columnaReyEnemigo   
 ){}
 
 int **comerTorre**(  
