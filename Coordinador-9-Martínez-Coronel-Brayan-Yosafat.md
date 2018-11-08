@@ -17,6 +17,7 @@ Las funciones que están delimitadas en el archivo [AlgoritmiaAjedrez.odt](https
 - Mostrar el tiempo restante (**Johan**)
 - Rendirse (**Jesus**)
 - Reiniciar partida (**Yosafat**)
+- convertirColumnaaNumero (**Yosafat**)
 
 **Sujetas a cambios y adiciones**
 ## Estructura de las Funciones
