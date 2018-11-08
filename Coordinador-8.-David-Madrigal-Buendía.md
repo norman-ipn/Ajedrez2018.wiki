@@ -67,17 +67,17 @@ Funciones Caballo:
 
 | Nombre de la función | Parámetros / Argumentos | Tipo de Retorno |
 |:-:|:-:|:-:|
-| moverPeon | int* filaInicialPeon, int* columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon, int colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
-| comerPeon | int* filaInicialPeon, int* columnaInicialPeon, int filaPiezaAComer, int columnaPiezaAComer, int colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
-| moverInicialmentePeon | int* filaInicialPeon, int* columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon, int colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
-| coronar | int colorPeon, int* piezaACambiar, int filaReyEnemigo, int columnaReyEnemigo | int |
-| hacerJaquePeon | int filaInicialPeon, int columnaInicialPeon, int colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
+| moverPeon | int* filaInicialPeon, int* columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon, char colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
+| comerPeon | int* filaInicialPeon, int* columnaInicialPeon, int filaPiezaAComer, int columnaPiezaAComer, char colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
+| moverInicialmentePeon | int* filaInicialPeon, int* columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon,char colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
+| coronar | char colorPeon, int* piezaACambiar, int filaReyEnemigo, int columnaReyEnemigo | int |
+| hacerJaquePeon | int filaInicialPeon, int columnaInicialPeon, char colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
 | moverTorre | int* filaInicialTorre, int* columnaInicialTorre, int filaDestinoTorre, int columnaDestinoTorre | int |
-| comerTorre | int* filaInicialTorre, int* columnaInicialTorre, int filaPiezaAComer, int columnaPiezaAComer, int colorTorre, int filaReyEnemigo, int columnaReyEnemigo | int |
+| comerTorre | int* filaInicialTorre, int* columnaInicialTorre, int filaPiezaAComer, int columnaPiezaAComer, char colorTorre, int filaReyEnemigo, int columnaReyEnemigo | int |
 | hacerJaqueTorre | int filaInicialTorre, int columnaInicialTorre, int filaReyEnemigo, int columnaReyEnemigo | int |
-| moverCaballo | int* filaInicialCaballo, int* columnaInicialCaballo, int filaDestinoCaballo, int columnaDestinoCaballo, int colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
-| comerCaballo | int* filaInicialCaballo, int* columnaInicialCaballo, int filaPiezaAComer, int columnaPiezaAComer, int colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
-| hacerJaqueCaballo | int filaInicialCaballo, int columnaInicialCaballo, int colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
+| moverCaballo | int* filaInicialCaballo, int* columnaInicialCaballo, int filaDestinoCaballo, int columnaDestinoCaballo, char colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
+| comerCaballo | int* filaInicialCaballo, int* columnaInicialCaballo, int filaPiezaAComer, int columnaPiezaAComer, char colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
+| hacerJaqueCaballo | int filaInicialCaballo, int columnaInicialCaballo, char colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
 
 ## En cabeceras:
 int **moverPeon**(  
@@ -85,7 +85,7 @@ int* filaInicialPeon,
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
 int columnaDestinoPeon,  
-int colorPeon,    
+char colorPeon,    
 int filaReyEnemigo,  
 int columnaReyEnemigo  
 ){} 
@@ -95,7 +95,7 @@ int* filaInicialPeon,
 int* columnaInicialPeon,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-int colorPeon,  
+char colorPeon,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){} 
@@ -105,13 +105,13 @@ int* filaInicialPeon,
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
 int columnaDestinoPeon,  
-int colorPeon,  
+char colorPeon,  
 int filaReyEnemigo,  
 int columnaReyEnemigo   
 ){}
 
 int **coronar**(  
-int colorPeon,  
+char colorPeon,  
 int* piezaACambiar,  
 int filaReyEnemigo,  
 int columnaReyEnemigo  
@@ -120,7 +120,7 @@ int columnaReyEnemigo
 int **hacerJaquePeon**(  
 int filaInicialPeon,  
 int columnaInicialPeon,  
-int colorPeon,  
+char colorPeon,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
@@ -137,7 +137,7 @@ int* filaInicialTorre,
 int* columnaInicialTorre,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-int colorTorre,  
+char colorTorre,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
@@ -154,7 +154,7 @@ int* filaInicialCaballo,
 int* columnaInicialCaballo,  
 int filaDestinoCaballo,  
 int columnaDestinoCaballo,   
-int colorCaballo,   
+char colorCaballo,   
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
@@ -164,7 +164,7 @@ int* filaInicialCaballo,
 int* columnaInicialCaballo,  
 int filaPiezaAComer,  
 int columnaPiezaAComer,  
-int colorCaballo,  
+char colorCaballo,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
@@ -172,7 +172,7 @@ int columnaReyEnemigo
 int **hacerJaqueCaballo**(  
 int filaInicialCaballo,  
 int columnaInicialCaballo,  
-int colorCaballo,  
+char colorCaballo,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
