@@ -27,7 +27,7 @@ imprimirTablero(int,int,int,int,int,int,int,int,int,int,int,int,int,int,int,int,
 | Nombre de las funciones     |  Parámetros                 |Tipo de retorno|
 | :-------------------------: | :------------------------:  | :-----------: |
 | `Recibircoordenas`          | int, la casilla de la pieza que quiere mover y la pieza y a donde la va a mover |     int      |
-| `Imprimir tablero` | int de confirmacion de que el movimiento es correcto por parte del equipo de movimeinto | void () solo impresion de el tablero |
+| `Imprimir tablero` | Recibe las coordenadas de todas las piezas | void () solo impresion de el tablero |
 
 ### Variables Para iniciar un contador
 
