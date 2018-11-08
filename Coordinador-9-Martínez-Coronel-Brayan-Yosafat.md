@@ -26,10 +26,10 @@ Las funciones que están delimitadas en el archivo [AlgoritmiaAjedrez.odt](https
 | cambiarTurno       | char    | char turno                                                                       |
 | ingresarComando    | int     | char turno, char tipoComando                                                     |
 | indicarTurno       | void    | char turno                                                                       |
-| moverPiezaIndicada | int     | int coordenadaPieza, int filaPieza, int coordenadaMovimiento, int filaMovimiento |
+| moverPiezaIndicada | int     | int columnaPieza, int filaPieza, int columnaMovimiento, int filaMovimiento       |
 | mostrarTiempo      | void    | int tiempo                                                                       |
-| rendirseJugador    | void     | char turno                                                    |
-| reiniciarPartida    | void     |                                                     |
+| rendirseJugador    | void    | char turno                                                                       |
+| reiniciarPartida   | void    |                                                                                  |
 
 ## Código de las Funciones
 ### Cambio de turno
