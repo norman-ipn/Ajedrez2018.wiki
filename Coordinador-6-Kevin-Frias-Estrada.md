@@ -9,14 +9,13 @@ Tablero
 
 ## Nombramiento de funciones: 
 
-### 
 int recibirCoordenadas(   ){
 return 0;
 }
 
 ### Imprimir tablero con la posición actual de las piezas 
 
-###El orden en que se mandan las piezas es importantes, favor mandar en ese orden.
+###  El orden en que se mandan las piezas es importantes, favor mandar en ese orden.
 
 void
 imprimirTablero (int peonBlanco1Columna, int peonBlanco2Columna,
