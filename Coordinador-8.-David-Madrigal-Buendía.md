@@ -84,10 +84,7 @@ int **moverPeon**(
 int* filaInicialPeon,  
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
-int columnaDestinoPeon,  
-char colorPeon,    
-int filaReyEnemigo,  
-int columnaReyEnemigo  
+int columnaDestinoPeon  
 ){} 
 
 int **comerPeon**(  
@@ -104,10 +101,7 @@ int **moverInicialmentePeon**(
 int* filaInicialPeon,  
 int* columnaInicialPeon,  
 int filaDestinoPeon,  
-int columnaDestinoPeon,  
-char colorPeon,  
-int filaReyEnemigo,  
-int columnaReyEnemigo   
+int columnaDestinoPeon  
 ){}
 
 int **coronar**(  
