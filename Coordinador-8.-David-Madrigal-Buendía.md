@@ -67,9 +67,9 @@ Funciones Caballo:
 
 | Nombre de la función | Parámetros / Argumentos | Tipo de Retorno |
 |:-:|:-:|:-:|
-| moverPeon | int* filaInicialPeon, int* columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon, char colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
+| moverPeon | int* filaInicialPeon, int* columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon | int |
 | comerPeon | int* filaInicialPeon, int* columnaInicialPeon, int filaPiezaAComer, int columnaPiezaAComer, char colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
-| moverInicialmentePeon | int* filaInicialPeon, int* columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon,char colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
+| moverInicialmentePeon | int* filaInicialPeon, int* columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon | int |
 | coronar | char colorPeon, int* piezaACambiar, int filaReyEnemigo, int columnaReyEnemigo | int |
 | hacerJaquePeon | int filaInicialPeon, int columnaInicialPeon, char colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
 | moverTorre | int* filaInicialTorre, int* columnaInicialTorre, int filaDestinoTorre, int columnaDestinoTorre | int |
