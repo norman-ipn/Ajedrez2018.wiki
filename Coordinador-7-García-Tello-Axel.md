@@ -14,27 +14,29 @@ Las personas que gusten estar en este grupo de trabajo, favor de colocar sus nom
 
     Alfil
 
-moverAlfil
+moverAlfil (Emmanuel)
 
-comerAlfil
+comerAlfil (Alan)
 
-hacerJaqueAlfil
+hacerJaqueAlfil (Emmanuel)
 
     Rey
 
-moverRey
+moverRey (Axel)
 
-comerRey
+comerRey (Yaron)
 
-detectarJaqueRey
+detectarJaqueRey (Alan)
+
+enrocar (Axel)
 
     Reina
 
-moverReina
+moverReina (Cesar)
 
-comerReina
+comerReina (Yaron)
 
-hacerJaqueReina
+hacerJaqueReina (Cesar)
 
 ## Entradas y salidas de cada función
 
