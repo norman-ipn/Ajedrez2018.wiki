@@ -65,96 +65,104 @@ Funciones Caballo:
 
 ## En tabla:
 
-| Nombre de la función | Parámetros / Argumentos | Tipo de Retorno |
-|:-:|:-:|:-:|
-| moverPeon | int *filaInicialPeon, int *columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon | int |
-| comerPeon | int *filaInicialPeon, int *columnaInicialPeon, int *filaPiezaAComer, int *columnaPiezaAComer | int |
-| moverInicialmentePeon | int *filaInicialPeon, int *columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon | int |
-| coronar | char colorPeon, int *piezaACambiar, int filaReyEnemigo, int columnaReyEnemigo | int |
-| hacerJaquePeon | int filaInicialPeon, int columnaInicialPeon, char colorPeon, int filaReyEnemigo, int columnaReyEnemigo | int |
-| moverTorre | int *filaInicialTorre, int *columnaInicialTorre, int filaDestinoTorre, int columnaDestinoTorre | int |
-| comerTorre | int *filaInicialTorre, int *columnaInicialTorre, int *filaPiezaAComer, int *columnaPiezaAComer| int |
-| hacerJaqueTorre | int filaInicialTorre, int columnaInicialTorre, int filaReyEnemigo, int columnaReyEnemigo | int |
-| moverCaballo | int *filaInicialCaballo, int *columnaInicialCaballo, int filaDestinoCaballo, int columnaDestinoCaballo | int |
-| comerCaballo | int *filaInicialCaballo, int *columnaInicialCaballo, int *filaPiezaAComer, int *columnaPiezaAComer | int |
-| hacerJaqueCaballo | int filaInicialCaballo, int columnaInicialCaballo, char colorCaballo, int filaReyEnemigo, int columnaReyEnemigo | int |
+| Nombre de la función | Parámetros / Argumentos | Tipo de Retorno | Descripción del Retorno |
+|:-:|:-:|:-:|:-:|
+| moverPeon | int[][] tablero, int filaInicialPeon, int columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon | int[][] | Devuelve el tablero modificado |
+| comerPeon | int[][] tablero, int filaInicialPeon, int columnaInicialPeon, int filaPiezaAComer, int columnaPiezaAComer | int[][] | Devuelve el tablero modificado |
+| moverInicialmentePeon | int[][] tablero, int filaInicialPeon, int columnaInicialPeon, int filaDestinoPeon, int columnaDestinoPeon | int[][] | Devuelve el tablero modificado |
+| coronar | int[][] tablero, int filaInicialPeon, int columnaInicialPeon, int piezaACambiar | int[][] | Devuelve el tablero modificado |
+| hacerJaquePeon | int[][] tablero, int filaInicialPeon, int columnaInicialPeon, int filaReyEnemigo, int columnaReyEnemigo | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
+| moverTorre | int[][] tablero, int filaInicialTorre, int columnaInicialTorre, int filaDestinoTorre, int columnaDestinoTorre | int[][] | Devuelve el tablero modificado |
+| comerTorre | int[][] tablero, int filaInicialTorre, int columnaInicialTorre, int filaPiezaAComer, int columnaPiezaAComer | int[][] | Devuelve el tablero modificado |
+| hacerJaqueTorre | int[][] tablero, int filaInicialTorre, int columnaInicialTorre, int filaReyEnemigo, int columnaReyEnemigo | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
+| moverCaballo | int[][] tablero, int filaInicialCaballo, int columnaInicialCaballo, int filaDestinoCaballo, int columnaDestinoCaballo | int[][] | Devuelve el tablero modificado |
+| comerCaballo | int[][] tablero, int filaInicialCaballo, int columnaInicialCaballo, int filaPiezaAComer, int columnaPiezaAComer | int[][] | Devuelve el tablero modificado |
+| hacerJaqueCaballo | int[][] tablero, int filaInicialCaballo, int columnaInicialCaballo, int filaReyEnemigo, int columnaReyEnemigo | int[][] | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
 
 ## En cabeceras:
-int **moverPeon**(  
-int *filaInicialPeon,  
-int *columnaInicialPeon,  
+int[][] **moverPeon**(  
+int[][] tablero,
+int filaInicialPeon,  
+int columnaInicialPeon,  
 int filaDestinoPeon,  
 int columnaDestinoPeon  
 ){} 
 
-int **comerPeon**(  
-int *filaInicialPeon,  
-int *columnaInicialPeon,  
-int *filaPiezaAComer,  
-int *columnaPiezaAComer  
+int[][] **comerPeon**(  
+int[][] tablero,  
+int filaInicialPeon,  
+int columnaInicialPeon,  
+int filaPiezaAComer,  
+int columnaPiezaAComer  
 ){} 
 
-int **moverInicialmentePeon**(  
-int *filaInicialPeon,  
-int *columnaInicialPeon,  
+int[][] **moverInicialmentePeon**(  
+int[][] tablero,  
+int filaInicialPeon,  
+int columnaInicialPeon,  
 int filaDestinoPeon,  
 int columnaDestinoPeon  
 ){}
 
-int **coronar**(  
-char colorPeon,  
-int *piezaACambiar,  
-int filaReyEnemigo,  
-int columnaReyEnemigo  
+int[][] **coronar**(  
+int[][] tablero,  
+int filaInicialPeon,  
+int columnaInicialPeon,  
+int piezaACambiar  
 ){}
 
 int **hacerJaquePeon**(  
+int[][] tablero,  
 int filaInicialPeon,  
 int columnaInicialPeon,  
-char colorPeon,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
 
-int **moverTorre**(  
-int *filaInicialTorre,  
-int *columnaInicialTorre,  
+int[][] **moverTorre**(  
+int[][] tablero,  
+int filaInicialTorre,  
+int columnaInicialTorre,  
 int filaDestinoTorre,  
 int columnaDestinoTorre,  
 ){}
 
-int **comerTorre**(  
-int *filaInicialTorre,  
-int *columnaInicialTorre,  
-int *filaPiezaAComer,  
-int *columnaPiezaAComer  
+int[][] **comerTorre**(  
+int[][] tablero,  
+int filaInicialTorre,  
+int columnaInicialTorre,  
+int filaPiezaAComer,  
+int columnaPiezaAComer  
 ){}
 
 int **hacerJaqueTorre**(  
+int[][] tablero,  
 int filaInicialTorre,  
 int columnaInicialTorre,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
 
-int **moverCaballo**(  
-int *filaInicialCaballo,  
-int *columnaInicialCaballo,  
+int[][] **moverCaballo**(  
+int[][] tablero,  
+int filaInicialCaballo,  
+int columnaInicialCaballo,  
 int filaDestinoCaballo,  
 int columnaDestinoCaballo  
 ){}
 
-int **comerCaballo**(  
-int *filaInicialCaballo,  
-int *columnaInicialCaballo,  
-int *filaPiezaAComer,  
-int *columnaPiezaAComer  
+int[][] **comerCaballo**(  
+int[][] tablero,  
+int filaInicialCaballo,  
+int columnaInicialCaballo,  
+int filaPiezaAComer,  
+int columnaPiezaAComer  
 ){}
 
 int **hacerJaqueCaballo**(  
+int[][] tablero,  
 int filaInicialCaballo,  
 int columnaInicialCaballo,  
-char colorCaballo,  
 int filaReyEnemigo,  
 int columnaReyEnemigo 
 ){}
