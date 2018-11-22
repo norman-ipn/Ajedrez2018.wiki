@@ -11,12 +11,12 @@ Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆
 # Lista de funciones:
 | Nombre                      | Nombre de la función       |  Parámetros  |Tipo de retorno|
 | :-------------------------: | :------------------------: |:---------:   | :-----------: |
-| `Jaque Mate`                | validarJaqueMate           |Posición de todas las piezas|     int       |
+| `Jaque Mate`                | validarJaqueMate           |Arreglo del tablero, columna de la última pieza movida, fila de la última pieza movida, turno|     int       |
 | `Rendirse`                  | cederElJuego               | Para activar esta función se necesita recibir un comando por parte del usuario en su respectivo turno   |     int       |
 | `Reiniciar`                 | reiniciar                  |Para activar esta función se necesita recibir un comando por parte del usuario y también la posición de todas las piezas|     int       |
-| `Movimientos limite`        | validarLimiteDeMovimientos | Numero de movimientos en los que no ha habido ninguna captura o movimiento de un peón           |     int       |
-| `Tablas por ahogado`        | validarTablasPorAhogado    |Posición de las todas las piezas|     int       |
-| `Insuficiencia de material` | validarPiezasSuficientes   | Cantidad y tipo de piezas que quedan por equipo             |     int       |
+| `Movimientos limite`        | validarLimiteDeMovimientos | Numero de movimientos en los que no ha habido ninguna captura o movimiento de un peón    (int)       |     int       |
+| `Tablas por ahogado`        | validarTablasPorAhogado    |Arreglo del tablero, columna de la última pieza movida, fila de la última pieza movida, turno|     int       |
+| `Insuficiencia de material` | validarPiezasSuficientes   | Arreglo del tablero |     int       |
 
 # Estructura del trabajo:
 | Tarea            | Persona(s) a realizarla      |  Trabajo a realizar  |
