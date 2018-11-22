@@ -68,16 +68,16 @@ Funciones Caballo:
 | Nombre de la función | Parámetros / Argumentos | Tipo de Retorno | Descripción del Retorno |
 |:-:|:-:|:-:|:-:|
 | moverPeon | int *posicionInicialPeon, int *posicionFinalPeon | void | Nada |
-| comerPeon | int *posicionInicialPeon, int *posicionFinalPeon | int | Sin especificar |
+| comerPeon | int *posicionInicialPeon, int *posicionFinalPeon | void | Nada |
 | moverInicialmentePeon | int *posicionInicialPeon, int *posicionFinalPeon | void | Nada |
 | coronar | int *posicionPeon, int pieza | void | Nada |
-| hacerJaquePeon | int[][] tablero | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
+| hacerJaquePeon | int[8][8] tablero, int filaInicialPeon, int columnaInicialPeon, int filaReyEnemigo, int columnaReyEnemigo | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
 | moverTorre | int *posicionInicialTorre, int *posicionFinalTorre | void | Nada |
-| comerTorre | int *posicionInicialTorre, int *posicionFinalTorre | int | Sin especificar |
-| hacerJaqueTorre | int[][] tablero | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
+| comerTorre | int *posicionInicialTorre, int *posicionFinalTorre | void | Nada |
+| hacerJaqueTorre | int[8][8] tablero, int filaInicialTorre, int columnaInicialTorre, int filaReyEnemigo, int columnaReyEnemigo  | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
 | moverCaballo | int *posicionInicialCaballo, int *posicionFinalCaballo | void | Nada |
-| comerCaballo | int *posicionInicialCaballo, int *posicionFinalCaballo | int | Sin especificar |
-| hacerJaqueCaballo | int[][] tablero | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
+| comerCaballo | int *posicionInicialCaballo, int *posicionFinalCaballo | void | Nada |
+| hacerJaqueCaballo | int[8][8] tablero, int filaInicialCaballo, int columnaInicialCaballo, int filaReyEnemigo, int columnaReyEnemigo | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
 
 ## En cabeceras:
 void **moverPeon**(  
@@ -85,7 +85,7 @@ int *posicionInicialPeon,
 int *posicionFinalPeon  
 ){} 
 
-int **comerPeon**(  
+void **comerPeon**(  
 int *posicionInicialPeon,  
 int *posicionFinalPeon  
 ){} 
@@ -101,7 +101,11 @@ int pieza
 ){}
 
 int **hacerJaquePeon**(  
-int tablero[8][8]  
+int tablero[8][8],  
+int filaInicialPeon,  
+int columnaInicialPeon,  
+int filaReyEnemigo,  
+int columnaReyEnemigo  
 ){}
 
 void **moverTorre**(  
@@ -109,13 +113,17 @@ int *posicionInicialTorre,
 int *posicionFinalTorre   
 ){}
 
-int **comerTorre**(  
+void **comerTorre**(  
 int *posicionInicialTorre,  
 int *posicionFinalTorre   
 ){}
 
 int **hacerJaqueTorre**(  
-int tablero[8][8]  
+int tablero[8][8],  
+int filaInicialTorre,  
+int columnaInicialTorre,  
+int filaReyEnemigo,  
+int columnaReyEnemigo  
 ){}
 
 void **moverCaballo**(  
@@ -129,5 +137,9 @@ int *posicionFinalCaballo
 ){}
 
 int **hacerJaqueCaballo**(  
-int tablero[8][8]  
+int tablero[8][8],  
+int filaInicialCaballo,  
+int columnaInicialCaballo,  
+int filaReyEnemigo,  
+int columnaReyEnemigo  
 ){}
