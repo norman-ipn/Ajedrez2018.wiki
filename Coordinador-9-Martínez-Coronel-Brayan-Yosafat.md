@@ -25,13 +25,12 @@ Las funciones que están delimitadas en el archivo [AlgoritmiaAjedrez.odt](https
 |       Función      |Retorno|                                  Parámetros Requeridos                                |
 | :----------------: |:-----:| :-----------------------------------------------------------------------------------: |
 | cambiarTurno       | char  | char * turno                                                                          |
-| ingresarComando    | void  | char turno, char tipoComando                                                          |
+| ingresarComando    | void  | char turno, char comando                                                              |
 | indicarTurno       | void  | char turno                                                                            |
-| moverPiezaIndicada | void  | int columnaPieza, int filaPieza, int columnaMovimiento, int filaMovimiento, char turno|
+| moverPiezaIndicada | void  | int * posicionInicialPieza, int * posicionFinalPieza                                  |
 | mostrarTiempo      | void  | int tiempo                                                                            |
 | rendirseJugador    | void  | char turno                                                                            |
 | reiniciarPartida   | void  |                                                                                       |
-| convertirColumnaANumero | int | char columna                                                                       |
 
 ## Código de las Funciones
 ### Cambio de turno
