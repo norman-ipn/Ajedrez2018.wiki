@@ -17,5 +17,5 @@
 # Nombre de funciones
 | Nombre |Nombre de la función|Parámetros|Retorno|
 |--|--|--|--|
-|Otra pieza tuya en el mismo lugar|`verificarDestinoDesocupado(){   }`|int coordenadaMovimiento, int filaMovimiento|int|
-|Verifica movimiento de cada pieza|`verificarMovimientoTorre(){    }` `verificarMovimientoRey(){    }`   `verificarMovimientoReina(){    }`  `verificarMovimientoAlfil(){    }`  `verificarMovimientoCaballo(){    }` `verificarMovimientoPeon(){    }`|int coordenadaPieza, int filaPieza, int coordenadaMovimiento, int filaMovimiento|int|
+|Otra pieza tuya en el mismo lugar|`verificarDestinoDesocupado(){   }`|int columnaFinal, int filaFinal|int|
+|Verifica movimiento de cada pieza|`verificarMovimientoTorre(){    }` `verificarMovimientoRey(){    }`   `verificarMovimientoReina(){    }`  `verificarMovimientoAlfil(){    }`  `verificarMovimientoCaballo(){    }` `verificarMovimientoPeon(){    }`|int columnaInicialPieza, int filaInicialPieza, int columnaFinalPieza, int filaFinalPieza|int|
