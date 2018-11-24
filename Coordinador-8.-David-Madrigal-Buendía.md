@@ -71,13 +71,13 @@ Funciones Caballo:
 | comerPeon | int *posicionInicialPeon, int *posicionFinalPeon | void | Nada |
 | moverInicialmentePeon | int *posicionInicialPeon, int *posicionFinalPeon | void | Nada |
 | coronar | int *posicionPeon, int pieza | void | Nada |
-| hacerJaquePeon | int filaInicialPeon, int columnaInicialPeon, int filaReyEnemigo, int columnaReyEnemigo | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
+| hacerJaquePeon | int[8][8] tablero, int filaInicialPeon, int columnaInicialPeon, int filaReyEnemigo, int columnaReyEnemigo | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
 | moverTorre | int *posicionInicialTorre, int *posicionFinalTorre | void | Nada |
 | comerTorre | int *posicionInicialTorre, int *posicionFinalTorre | void | Nada |
 | hacerJaqueTorre | int[8][8] tablero, int filaInicialTorre, int columnaInicialTorre, int filaReyEnemigo, int columnaReyEnemigo  | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
 | moverCaballo | int *posicionInicialCaballo, int *posicionFinalCaballo | void | Nada |
 | comerCaballo | int *posicionInicialCaballo, int *posicionFinalCaballo | void | Nada |
-| hacerJaqueCaballo | int filaInicialCaballo, int columnaInicialCaballo, int filaReyEnemigo, int columnaReyEnemigo | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
+| hacerJaqueCaballo | int[8][8] tablero, int filaInicialCaballo, int columnaInicialCaballo, int filaReyEnemigo, int columnaReyEnemigo | int | 0 - No hay Jaque, 1 - Rey blanco en jaque, 2 - Rey negro en jaque |
 
 ## En cabeceras:
 void **moverPeon**(  
