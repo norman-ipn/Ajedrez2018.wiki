@@ -44,65 +44,31 @@ hacerJaqueReina (Cesar)
 
 _Entradas_
 
-apuntador entero "ubicacionHorizontal" [1-8]
+Apuntador entero posicionInicial
 
-apuntador entero "ubicacionVertical" [1-8]
-
-entero "nuevaUbicacionHorizontal" [1-8]
-
-entero "nuevaUbicacionVertical" [1-8]
-
-apuntador entero "movimientosLimite"
-
-_Dependencias de otras funciones_
-
-verificarMovimientoAlfil()
-
-_Salidas_
-
-[0] si no se puede mover la pieza
-
-[1] si se movio la pieza
-
-[2] Si se movio la pieza pero comio una pieza enemiga (llamar detectarJaqueRey de forma manual)
+Apuntador entero posicionFinal
 
 **comerAlfil**
 
 _Entradas_
 
-texto "color" [b,n]
+Apuntador entero posicionPiezaCome
 
-numero entero "ubicacionHorizontal" [1-8]
-
-numero entero "ubicacionVertical" [1-8]
-
-Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
-
-_Acciones_
-
-Cambia las coordenadas de la pieza comida a [0,0] marcandola como eliminada
+Apuntador entero posicionPiezaComida
 
 **hacerJaqueAlfil**
 
 _Entradas_
 
-Texto "colorAlfil" [b,n]
+Arreglo entero tablero
 
-numero entero "ubicacionHorizontal" [1-8]
+Entero filaAlfil
 
-numero entero "ubicacionVertical" [1-8]
+Entero columnaAlfil
 
-numero entero "ubicacionReyHorizontal" [1-8]
+Entero filaRey
 
-numero entero "ubicacionReyVerical" [1-8]
-
-_Dependencias de otras funciones_
-
-verificarMovimientoAlfil()
-
-_Acciones_
-
-Manda a imprimir un mensaje de error si el rey esta en jaque
+Entero columnaRey
 
 _Salidas_
 
@@ -116,51 +82,23 @@ _Salidas_
 
 _Entradas_
 
-Apuntador entero "ubicacionHorizontal" [1-8]
+Apuntador entero posicionInicial
 
-Apuntador entero "ubicacionVertical" [1-8]
-
-Entero "nuevaUbicacionHorizontal" [1-8]
-
-Entero "nuevaUbicacionVertical" [1-8]
-
-Apuntador entero "movimientosLimite"
-
-Apuntador entero "contadorMovimientoRey"
-
-_Dependencias de otras funciones_
-
-verificarMovimientoRey()
-
-_Salidas_
-
-[0] si no se pudo mover la pieza
-
-[1] Si se pudo mover la pieza
-
-[2] si se pudo mover la pieza pero comiendo una pieza enemiga (llamar a detectarJaqueRey de forma manual)
+Apuntador entero posicionFinal
 
 **comerRey**
 
 _Entradas_
 
-texto "color" [b,n]
+Apuntador entero posicionPiezaCome
 
-numero entero "ubicacionHorizontal" [1-8]
-
-numero entero "ubicacionVerical" [1-8]
-
-Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
-
-_Acciones_
-
-Cambia las coordenadas de la pieza comida a [0,0] marcandola como eliminada
+Apuntador entero posicionPiezaComida
 
 **detectarJaqueRey**
 
 _Entradas_
 
-Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
+arreglo entero tablero
 
 _Dependencia de otras funciones_
 
@@ -186,65 +124,31 @@ _Salidas_
 
 _Entradas_
 
-Apuntador entero "ubicacionHorizontal" [1-8]
+Apuntador entero posicionInicial
 
-Apuntador entero "ubicacionVertical" [1-8]
-
-Entero "nuevaUbicacionHorizontal" [1-8]
-
-Entero "nuevaUbicacionVertical" [1-8]
-
-Apuntador entero "movimientosLimite"
-
-_Dependencias de otras funciones_
-
-verificarMovimientoReina()
-
-_Salidas_
-
-[0] si no se pudo mover la pieza
-
-[1] si se pudo mover la pieza
-
-[2] si se pudo mover la pieza pero comiendo una pieza enemiga (llamar a la función detectarJaqueRey de forma manual)
+Apuntador entero posicionFinal
 
 **comerReina**
 
 _Entradas_
 
-texto "color" [b,n]
+Apuntador entero posicionPiezaCome
 
-numero entero "ubicacionHorizontal" [1-8]
-
-numero entero "ubicacionVerical" [1-8]
-
-Los datos de todas las piezas (ubicación horizontal, ubicación vertical, color)
-
-_Acciones_
-
-Cambia las coordenadas de la pieza comida a [0,0] marcandola como eliminada
+Apuntador entero posicionPiezaComida
 
 **hacerJaqueReina**
 
 _Entradas_
 
-Texto "colorReina"
+Arreglo entero tablero
 
-Numero entero "ubicacionHorizontal" [1-8]
+Numero entero filaReina
 
-Numero entero "ubicacionVertical" [1-8]
+Numero entero columnaReina
 
-Numero entero "ubicacionReyHorizontal" [1-8]
+Numero entero filaRey
 
-Numero entero "ubicacionReyVertical" [1-8]
-
-_Dependencias con otra funciones_
-
-verificarMovimientoReina()
-
-_Acciones_
-
-Manda un mensaje de que el rey esta en jaque
+Numero entero columnaRey
 
 _Salidas_
 
@@ -256,20 +160,8 @@ _Salidas_
 
 **enrocar**
 
-_Entras_
+_Entradas_
 
-entero "contadorMovimientosRey"
+Apuntador entero tablero
 
-entero "contadorMovimientosTorre"
-
-Apuntador entero "ubicacionHorizontalRey"
-
-Apuntador entero "ubicacionHorizontalTorre"
-
-Apuntador entero "movimientosLimite"
-
-_Salida_
-
-[0] si no se pudo hacer el enroque
-
-[1] si se hiso el enroque
+Entero valorRey
