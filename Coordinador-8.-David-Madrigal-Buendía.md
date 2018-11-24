@@ -101,6 +101,7 @@ int pieza
 ){}
 
 int **hacerJaquePeon**(  
+int tablero[8][8],  
 int filaInicialPeon,  
 int columnaInicialPeon,  
 int filaReyEnemigo,  
@@ -136,6 +137,7 @@ int *posicionFinalCaballo
 ){}
 
 int **hacerJaqueCaballo**(  
+int tablero[8][8],  
 int filaInicialCaballo,  
 int columnaInicialCaballo,  
 int filaReyEnemigo,  
