@@ -75,12 +75,6 @@ Integrantes:
   <td>cambiarJugador</td>
   <td>sin parametros</td>
 </tr>
-<tr>
-  <td>8.2.1.1 Como saber si el jugador ya movió</td>
-  <td>int</td>
-  <td>saberCuandoYaMovio</td>
-  <td>sin parametros</td>
-</tr>
 </table>
 </html>
 
