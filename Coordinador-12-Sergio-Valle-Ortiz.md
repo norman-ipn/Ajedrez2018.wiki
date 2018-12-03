@@ -11,7 +11,7 @@ Equipo dinamita 🔥 😈 💯 🤠 🧙🏾 🤙🏻 🤟🏽 💎 🍆
 # Lista de funciones:
 | Nombre                      | Nombre de la función       |  Parámetros  |Tipo de retorno|
 | :-------------------------: | :------------------------: |:---------:   | :-----------: |
-| `Jaque Mate`                | validarJaqueMate           |Arreglo del tablero, columna de la última pieza movida, fila de la última pieza movida, turno|     int = 0, si no hay jaque mate; int = 1, si hay jaque mate       |
+| `Jaque Mate`                | validarJaqueMate           |Arreglo del tablero, fila de la última pieza movida, columna de la última pieza movida, turno|     int = 0, si no hay jaque mate; int = 1, si hay jaque mate       |
 | `Rendirse`                  | cederElJuego               | Para activar esta función se necesita recibir un comando por parte del usuario en su respectivo turno   |     int       |
 | `Reiniciar`                 | reiniciar                  |Para activar esta función se necesita recibir un comando por parte del usuario y también la posición de todas las piezas|     int       |
 | `Movimientos limite`        | validarLimiteDeMovimientos | Numero de movimientos en los que no ha habido ninguna captura o movimiento de un peón    (int)       |     int = 0, si no hay tablas por ML, int = 1, si hay tablas por ML      |
